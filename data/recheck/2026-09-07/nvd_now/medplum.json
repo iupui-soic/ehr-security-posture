@@ -1,0 +1,395 @@
+{
+ "system_id": "medplum",
+ "cpe_hints": [
+  "cpe:2.3:a:medplum:medplum"
+ ],
+ "queries": [
+  {
+   "method": "cpe",
+   "query": "cpe:2.3:a:medplum:medplum",
+   "count": 0
+  },
+  {
+   "method": "keyword",
+   "query": "medplum",
+   "count": 3
+  }
+ ],
+ "vulnerabilities": [
+  {
+   "cve": {
+    "id": "CVE-2026-49120",
+    "sourceIdentifier": "disclosure@vulncheck.com",
+    "published": "2026-06-02T20:16:39.503",
+    "lastModified": "2026-07-22T19:10:00.120",
+    "vulnStatus": "Deferred",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Medplum before 5.1.14 contains a server-side request forgery vulnerability in the subscription worker that allows authenticated users to perform unauthorized internal network requests by creating FHIR Subscription resources with arbitrary endpoint URLs. Attackers can point subscription endpoints at internal addresses such as cloud instance metadata services, internal databases, or container orchestration endpoints to exfiltrate IAM credentials and patient health records via the POST body containing full FHIR resource payloads."
+     },
+     {
+      "lang": "es",
+      "value": "Medplum anterior a la versi\u00f3n 5.1.14 contiene una vulnerabilidad de falsificaci\u00f3n de petici\u00f3n del lado del servidor en el trabajador de suscripciones que permite a los usuarios autenticados realizar peticiones de red internas no autorizadas al crear recursos de Suscripci\u00f3n FHIR con URLs de punto final arbitrarias. Los atacantes pueden dirigir los puntos finales de suscripci\u00f3n a direcciones internas como servicios de metadatos de instancias en la nube, bases de datos internas o puntos finales de orquestaci\u00f3n de contenedores para exfiltrar credenciales de IAM y registros de salud de pacientes a trav\u00e9s del cuerpo de la petici\u00f3n POST que contiene cargas \u00fatiles completas de recursos FHIR."
+     }
+    ],
+    "affected": [
+     {
+      "source": "disclosure@vulncheck.com",
+      "affectedData": [
+       {
+        "vendor": "medplum",
+        "product": "medplum",
+        "defaultStatus": "affected",
+        "repo": "https://github.com/medplum/medplum",
+        "packageURL": "pkg:github/medplum/medplum",
+        "versions": [
+         {
+          "version": "0",
+          "lessThan": "5.1.14",
+          "versionType": "semver",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV40": [
+      {
+       "source": "disclosure@vulncheck.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "4.0",
+        "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+        "baseScore": 6.3,
+        "baseSeverity": "MEDIUM",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "attackRequirements": "NONE",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "vulnConfidentialityImpact": "NONE",
+        "vulnIntegrityImpact": "LOW",
+        "vulnAvailabilityImpact": "NONE",
+        "subConfidentialityImpact": "HIGH",
+        "subIntegrityImpact": "LOW",
+        "subAvailabilityImpact": "NONE",
+        "exploitMaturity": "NOT_DEFINED",
+        "confidentialityRequirement": "NOT_DEFINED",
+        "integrityRequirement": "NOT_DEFINED",
+        "availabilityRequirement": "NOT_DEFINED",
+        "modifiedAttackVector": "NOT_DEFINED",
+        "modifiedAttackComplexity": "NOT_DEFINED",
+        "modifiedAttackRequirements": "NOT_DEFINED",
+        "modifiedPrivilegesRequired": "NOT_DEFINED",
+        "modifiedUserInteraction": "NOT_DEFINED",
+        "modifiedVulnConfidentialityImpact": "NOT_DEFINED",
+        "modifiedVulnIntegrityImpact": "NOT_DEFINED",
+        "modifiedVulnAvailabilityImpact": "NOT_DEFINED",
+        "modifiedSubConfidentialityImpact": "NOT_DEFINED",
+        "modifiedSubIntegrityImpact": "NOT_DEFINED",
+        "modifiedSubAvailabilityImpact": "NOT_DEFINED",
+        "Safety": "NOT_DEFINED",
+        "Automatable": "NOT_DEFINED",
+        "Recovery": "NOT_DEFINED",
+        "valueDensity": "NOT_DEFINED",
+        "vulnerabilityResponseEffort": "NOT_DEFINED",
+        "providerUrgency": "NOT_DEFINED"
+       }
+      }
+     ],
+     "cvssMetricV31": [
+      {
+       "source": "disclosure@vulncheck.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+        "baseScore": 8.5,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "LOW",
+        "userInteraction": "NONE",
+        "scope": "CHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "LOW",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 3.1,
+       "impactScore": 4.7
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-06-03T13:19:42.492705Z",
+        "id": "CVE-2026-49120",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "no"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "disclosure@vulncheck.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-918"
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://github.com/medplum/medplum/commit/87595e98d756d840d70d9dc87beb9d4f9e158b59",
+      "source": "disclosure@vulncheck.com"
+     },
+     {
+      "url": "https://github.com/medplum/medplum/pull/9334",
+      "source": "disclosure@vulncheck.com"
+     },
+     {
+      "url": "https://github.com/medplum/medplum/releases/tag/v5.1.14",
+      "source": "disclosure@vulncheck.com"
+     },
+     {
+      "url": "https://www.vulncheck.com/advisories/medplum-ssrf-via-fhir-subscription-endpoint",
+      "source": "disclosure@vulncheck.com"
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-44506",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-09-03T20:17:21.177",
+    "lastModified": "2026-09-04T14:17:19.303",
+    "vulnStatus": "Received",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Medplum is a developer platform that enables development of healthcare apps. In Medplum versions 4.1.10 through 5.1.6, the /oauth2/register endpoint could return the client_secret of preconfigured OAuth clients defined via the defaultOAuthClients server configuration when a matching redirect_uri was provided. This issue has been patched in version 5.1.7."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security-advisories@github.com",
+      "affectedData": [
+       {
+        "vendor": "medplum",
+        "product": "medplum",
+        "versions": [
+         {
+          "version": ">= 4.1.10, < 5.1.7",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security-advisories@github.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+        "baseScore": 8.2,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "LOW",
+        "privilegesRequired": "NONE",
+        "userInteraction": "NONE",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "LOW",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "NONE"
+       },
+       "exploitabilityScore": 3.9,
+       "impactScore": 4.2
+      }
+     ],
+     "ssvcV203": [
+      {
+       "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+       "ssvcData": {
+        "timestamp": "2026-09-04T13:28:17.536896Z",
+        "id": "CVE-2026-44506",
+        "options": [
+         {
+          "exploitation": "none"
+         },
+         {
+          "automatable": "yes"
+         },
+         {
+          "technicalImpact": "partial"
+         }
+        ],
+        "role": "CISA Coordinator",
+        "version": "2.0.3"
+       }
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security-advisories@github.com",
+      "type": "Secondary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-200"
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://github.com/medplum/medplum/releases/tag/v5.1.7",
+      "source": "security-advisories@github.com"
+     },
+     {
+      "url": "https://github.com/medplum/medplum/security/advisories/GHSA-ch8p-j6cm-r7w5",
+      "source": "security-advisories@github.com"
+     }
+    ]
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2026-53728",
+    "sourceIdentifier": "security-advisories@github.com",
+    "published": "2026-09-03T20:17:21.643",
+    "lastModified": "2026-09-03T20:17:21.643",
+    "vulnStatus": "Received",
+    "cveTags": [],
+    "descriptions": [
+     {
+      "lang": "en",
+      "value": "Medplum is a developer platform that enables development of healthcare apps. Prior to version 5.1.6, the external identity provider callback at GET /auth/external accepts attacker-controlled redirect URIs that only need to start with a registered client redirect URI, rather than matching exactly. After a successful external IdP login, the server appends Medplum login and code values to that attacker-supplied URL and issues a redirect. Because the external login request state is serialized as raw JSON and later trusted by the callback, an attacker who can tamper with state.redirectUri can cause Medplum to redirect authorization artifacts to an attacker-controlled endpoint. When the registered redirect URI is a bare origin or another prefix that can be extended into a different hostname, this becomes a cross-origin authorization code leak. This issue has been patched in version 5.1.6."
+     }
+    ],
+    "affected": [
+     {
+      "source": "security-advisories@github.com",
+      "affectedData": [
+       {
+        "vendor": "medplum",
+        "product": "medplum",
+        "versions": [
+         {
+          "version": "< 5.1.6",
+          "status": "affected"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "security-advisories@github.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:L",
+        "baseScore": 7.1,
+        "baseSeverity": "HIGH",
+        "attackVector": "NETWORK",
+        "attackComplexity": "HIGH",
+        "privilegesRequired": "NONE",
+        "userInteraction": "REQUIRED",
+        "scope": "UNCHANGED",
+        "confidentialityImpact": "HIGH",
+        "integrityImpact": "HIGH",
+        "availabilityImpact": "LOW"
+       },
+       "exploitabilityScore": 1.6,
+       "impactScore": 5.5
+      }
+     ]
+    },
+    "weaknesses": [
+     {
+      "source": "security-advisories@github.com",
+      "type": "Primary",
+      "description": [
+       {
+        "lang": "en",
+        "value": "CWE-345"
+       },
+       {
+        "lang": "en",
+        "value": "CWE-601"
+       }
+      ]
+     }
+    ],
+    "references": [
+     {
+      "url": "https://github.com/medplum/medplum/commit/7ae10035ddadde4dba7b18d3156553940465b3a1",
+      "source": "security-advisories@github.com"
+     },
+     {
+      "url": "https://github.com/medplum/medplum/pull/8749",
+      "source": "security-advisories@github.com"
+     },
+     {
+      "url": "https://github.com/medplum/medplum/releases/tag/v5.1.6",
+      "source": "security-advisories@github.com"
+     },
+     {
+      "url": "https://github.com/medplum/medplum/security/advisories/GHSA-m44r-7c5h-m6mj",
+      "source": "security-advisories@github.com"
+     }
+    ]
+   }
+  }
+ ],
+ "match_meta": {
+  "CVE-2026-49120": {
+   "match_method": "keyword",
+   "match_confidence": "low",
+   "matched_hint": "medplum"
+  },
+  "CVE-2026-44506": {
+   "match_method": "keyword",
+   "match_confidence": "low",
+   "matched_hint": "medplum"
+  },
+  "CVE-2026-53728": {
+   "match_method": "keyword",
+   "match_confidence": "low",
+   "matched_hint": "medplum"
+  }
+ },
+ "n_total": 3,
+ "n_high": 0,
+ "n_low": 3,
+ "snapshot_date": "2026-06-09"
+}

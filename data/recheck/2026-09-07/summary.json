@@ -1,0 +1,198 @@
+{
+ "snapshot_date": "2026-06-09",
+ "recheck_date": "2026-09-07",
+ "nvd": {
+  "openmrs": {
+   "then": 33,
+   "now": 33,
+   "then_high": 19,
+   "now_high": 19
+  },
+  "openemr": {
+   "then": 223,
+   "now": 234,
+   "then_high": 223,
+   "now_high": 234
+  },
+  "gnuhealth": {
+   "then": 0,
+   "now": 0,
+   "then_high": 0,
+   "now_high": 0
+  },
+  "ehrbase": {
+   "then": 0,
+   "now": 0,
+   "then_high": 0,
+   "now_high": 0
+  },
+  "medplum": {
+   "then": 1,
+   "now": 3,
+   "then_high": 0,
+   "now_high": 0
+  }
+ },
+ "vulnerable_dependencies": {
+  "then": {
+   "ehrbase": 16,
+   "medplum": 2,
+   "openemr": 3,
+   "openmrs": 12
+  },
+  "now": {
+   "ehrbase": 16,
+   "medplum": 25,
+   "openemr": 19,
+   "openmrs": 17
+  }
+ },
+ "spofs": {
+  "then": {
+   "shared_vulnerable": 14,
+   "reachable_spofs": 11,
+   "clusters": {
+    "maven:ehrbase+openmrs": [
+     "commons-io",
+     "commons-lang3",
+     "jackson-databind",
+     "jackson-datatype-jsr310",
+     "postgresql",
+     "spring-beans",
+     "spring-context",
+     "spring-core",
+     "spring-web",
+     "spring-webmvc"
+    ],
+    "npm:medplum+openemr": [
+     "uuid"
+    ]
+   }
+  },
+  "now": {
+   "shared_vulnerable": 20,
+   "reachable_spofs": 12,
+   "clusters": {
+    "maven:ehrbase+openmrs": [
+     "commons-io",
+     "commons-lang3",
+     "jackson-databind",
+     "jackson-datatype-jsr310",
+     "postgresql",
+     "spring-beans",
+     "spring-context",
+     "spring-core",
+     "spring-web",
+     "spring-webmvc"
+    ],
+    "npm:medplum+openemr": [
+     "postcss",
+     "uuid"
+    ]
+   }
+  }
+ },
+ "kev": {
+  "catalog_then": 1619,
+  "catalog_now": 1695,
+  "core_scope_kev_then": [
+   "CVE-2022-22965"
+  ],
+  "core_scope_kev_now": [
+   "CVE-2022-22965"
+  ]
+ },
+ "epss": {
+  "disclosed_ge_0.5_then": 9,
+  "disclosed_ge_0.5_now": 18,
+  "spof_packages_ge_0.5_then": [
+   "jackson-databind",
+   "spring-beans",
+   "spring-core",
+   "spring-web",
+   "spring-webmvc"
+  ],
+  "spof_packages_ge_0.5_now": [
+   "spring-beans",
+   "spring-web",
+   "spring-webmvc"
+  ],
+  "median_abs_change": 0.0127,
+  "max_abs_change": 0.888,
+  "n_scored": 419
+ },
+ "scorecard": {
+  "repos_available": [
+   "github.com/ehrbase/ehrbase",
+   "github.com/medplum/medplum",
+   "github.com/openemr/openemr",
+   "github.com/openmrs/openmrs-core",
+   "github.com/openmrs/openmrs-esm-core"
+  ],
+  "comparable_cells": 59,
+  "changed_cells": 7,
+  "restricted_mean_then": {
+   "openmrs": 5.32,
+   "openemr": 4.56,
+   "ehrbase": 5.17,
+   "medplum": 9.56
+  },
+  "restricted_mean_now": {
+   "openmrs": 5.55,
+   "openemr": 4.78,
+   "ehrbase": 5.17,
+   "medplum": 8.69
+  },
+  "changes": [
+   {
+    "system": "openmrs",
+    "repo": "github.com/openmrs/openmrs-core",
+    "check": "Code-Review",
+    "then": 2.0,
+    "now": 4
+   },
+   {
+    "system": "openmrs",
+    "repo": "github.com/openmrs/openmrs-core",
+    "check": "Pinned-Dependencies",
+    "then": 0.0,
+    "now": 4
+   },
+   {
+    "system": "openmrs",
+    "repo": "github.com/openmrs/openmrs-esm-core",
+    "check": "Pinned-Dependencies",
+    "then": 1.0,
+    "now": 0
+   },
+   {
+    "system": "openemr",
+    "repo": "github.com/openemr/openemr",
+    "check": "Code-Review",
+    "then": 1.0,
+    "now": 5
+   },
+   {
+    "system": "openemr",
+    "repo": "github.com/openemr/openemr",
+    "check": "SAST",
+    "then": 10.0,
+    "now": 8
+   },
+   {
+    "system": "medplum",
+    "repo": "github.com/medplum/medplum",
+    "check": "Token-Permissions",
+    "then": 10.0,
+    "now": 0
+   },
+   {
+    "system": "medplum",
+    "repo": "github.com/medplum/medplum",
+    "check": "Vulnerabilities",
+    "then": 7.0,
+    "now": 3
+   }
+  ]
+ }
+}

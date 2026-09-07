@@ -84,3 +84,15 @@ table `ehr_security_dataset.parquet`:
   release). Raw third-party responses retain their sources' terms.
 - Regenerate end-to-end with `make all` against the pinned snapshot. Bump
   `snapshot_date` for a new dated snapshot; raw archives are never overwritten.
+
+## Temporal re-check (added 2026-09-07)
+
+`make recheck` (`scripts/temporal_recheck.py`) re-queries NVD, CISA KEV, FIRST EPSS,
+OSV (against the *same* pinned SBOM components) and the public OpenSSF Scorecard API
+on the day it is run, rebuilds the dependency graph from the re-query with the same
+exclusions, and writes then-vs-now numbers to `data/recheck/<date>/summary.json`.
+The dated snapshot under `data/raw/<snapshot>/` and `data/interim/` are never
+modified. The first run, `data/recheck/2026-09-07/`, is the three-month comparison
+reported in the paper (Threats to Validity, "Temporal validity"). Scorecard is
+compared cell-by-cell only where the public API indexes the repository (5 of 7
+GitHub repositories); O3-as-shipped scope is not re-queried.

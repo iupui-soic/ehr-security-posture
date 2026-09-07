@@ -1,0 +1,1093 @@
+{
+ "system_id": "medplum",
+ "n_packages": 867,
+ "n_vulnerable": 27,
+ "vuln_map": {
+  "pkg:npm/%40hono/node-server@1.19.14": {
+   "purl": "pkg:npm/%40hono/node-server@1.19.14",
+   "name": "@hono/node-server",
+   "version": "1.19.14",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-frvp-7c67-39w9"
+   ]
+  },
+  "pkg:npm/%40medplum/core": {
+   "purl": "pkg:npm/%40medplum/core",
+   "name": "@medplum/core",
+   "version": "UNKNOWN",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-m44r-7c5h-m6mj"
+   ]
+  },
+  "pkg:npm/%40opentelemetry/core@2.7.1": {
+   "purl": "pkg:npm/%40opentelemetry/core@2.7.1",
+   "name": "@opentelemetry/core",
+   "version": "2.7.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-8988-4f7v-96qf"
+   ]
+  },
+  "pkg:npm/%40opentelemetry/propagator-jaeger@2.7.1": {
+   "purl": "pkg:npm/%40opentelemetry/propagator-jaeger@2.7.1",
+   "name": "@opentelemetry/propagator-jaeger",
+   "version": "2.7.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-45rx-2jwx-cxfr"
+   ]
+  },
+  "pkg:npm/adm-zip@0.5.17": {
+   "purl": "pkg:npm/adm-zip@0.5.17",
+   "name": "adm-zip",
+   "version": "0.5.17",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-xcpc-8h2w-3j85"
+   ]
+  },
+  "pkg:npm/aws-cdk-lib@2.258.0": {
+   "purl": "pkg:npm/aws-cdk-lib@2.258.0",
+   "name": "aws-cdk-lib",
+   "version": "2.258.0",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-vcrf-j523-4mrf"
+   ]
+  },
+  "pkg:npm/axios@1.17.0": {
+   "purl": "pkg:npm/axios@1.17.0",
+   "name": "axios",
+   "version": "1.17.0",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-42h9-826w-cgv3",
+    "GHSA-7q8q-rj6j-mhjq",
+    "GHSA-f4gw-2p7v-4548",
+    "GHSA-gcfj-64vw-6mp9",
+    "GHSA-hcpx-6fm6-wx23",
+    "GHSA-jqh4-m9w3-8hp9",
+    "GHSA-mmx7-hfxf-jppx",
+    "GHSA-mwf2-3pr3-8698",
+    "GHSA-pmv8-rq9r-6j72",
+    "GHSA-xj6q-8x83-jv6g"
+   ]
+  },
+  "pkg:npm/body-parser@2.2.2": {
+   "purl": "pkg:npm/body-parser@2.2.2",
+   "name": "body-parser",
+   "version": "2.2.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-v422-hmwv-36x6"
+   ]
+  },
+  "pkg:npm/brace-expansion@2.1.1": {
+   "purl": "pkg:npm/brace-expansion@2.1.1",
+   "name": "brace-expansion",
+   "version": "2.1.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-3jxr-9vmj-r5cp",
+    "GHSA-mh99-v99m-4gvg",
+    "GHSA-rgw5-rvv9-x895"
+   ]
+  },
+  "pkg:npm/brace-expansion@5.0.6": {
+   "purl": "pkg:npm/brace-expansion@5.0.6",
+   "name": "brace-expansion",
+   "version": "5.0.6",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-3jxr-9vmj-r5cp",
+    "GHSA-mh99-v99m-4gvg",
+    "GHSA-rgw5-rvv9-x895"
+   ]
+  },
+  "pkg:npm/fast-uri@3.1.2": {
+   "purl": "pkg:npm/fast-uri@3.1.2",
+   "name": "fast-uri",
+   "version": "3.1.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-4c8g-83qw-93j6",
+    "GHSA-7p8r-x3mc-p8w7",
+    "GHSA-f65p-4m7j-42xc",
+    "GHSA-fph4-wmhf-6fwf",
+    "GHSA-jqff-g426-hqxp",
+    "GHSA-v2hh-gcrm-f6hx"
+   ]
+  },
+  "pkg:npm/form-data@2.5.5": {
+   "purl": "pkg:npm/form-data@2.5.5",
+   "name": "form-data",
+   "version": "2.5.5",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-hmw2-7cc7-3qxx"
+   ]
+  },
+  "pkg:npm/form-data@4.0.5": {
+   "purl": "pkg:npm/form-data@4.0.5",
+   "name": "form-data",
+   "version": "4.0.5",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-hmw2-7cc7-3qxx"
+   ]
+  },
+  "pkg:npm/hono@4.12.23": {
+   "purl": "pkg:npm/hono@4.12.23",
+   "name": "hono",
+   "version": "4.12.23",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-54fx-42gc-7vw4",
+    "GHSA-79qm-7rj5-m7r9",
+    "GHSA-88fw-hqm2-52qc",
+    "GHSA-8j4g-w8fx-2239",
+    "GHSA-f23p-vx2j-j53r",
+    "GHSA-hvrm-45r6-mjfj",
+    "GHSA-j6c9-x7qj-28xf",
+    "GHSA-rv63-4mwf-qqc2",
+    "GHSA-w62v-xxxg-mg59",
+    "GHSA-wgpf-jwqj-8h8p",
+    "GHSA-wwfh-h76j-fc44",
+    "GHSA-xgm2-5f3f-mvvc"
+   ]
+  },
+  "pkg:npm/ip-address@10.2.0": {
+   "purl": "pkg:npm/ip-address@10.2.0",
+   "name": "ip-address",
+   "version": "10.2.0",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-22jq-vg5j-6vgg",
+    "GHSA-4xrf-jv44-h6hh",
+    "GHSA-mwp4-54f8-5fhr"
+   ]
+  },
+  "pkg:npm/js-yaml@4.1.1": {
+   "purl": "pkg:npm/js-yaml@4.1.1",
+   "name": "js-yaml",
+   "version": "4.1.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-52cp-r559-cp3m",
+    "GHSA-5p4m-2wfm-xmqj",
+    "GHSA-h67p-54hq-rp68"
+   ]
+  },
+  "pkg:npm/nodemailer@8.0.10": {
+   "purl": "pkg:npm/nodemailer@8.0.10",
+   "name": "nodemailer",
+   "version": "8.0.10",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-p6gq-j5cr-w38f"
+   ]
+  },
+  "pkg:npm/protobufjs@7.6.2": {
+   "purl": "pkg:npm/protobufjs@7.6.2",
+   "name": "protobufjs",
+   "version": "7.6.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-f38q-mgvj-vph7",
+    "GHSA-j3f2-48v5-ccww"
+   ]
+  },
+  "pkg:npm/qs@6.15.2": {
+   "purl": "pkg:npm/qs@6.15.2",
+   "name": "qs",
+   "version": "6.15.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-4mjr-xmp4-gh2g",
+    "GHSA-x5fp-wj9c-mxmx"
+   ]
+  },
+  "pkg:npm/tar@7.5.16": {
+   "purl": "pkg:npm/tar@7.5.16",
+   "name": "tar",
+   "version": "7.5.16",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-23hp-3jrh-7fpw",
+    "GHSA-8x88-c5mf-7j5w",
+    "GHSA-gvwx-54wh-qm9j",
+    "GHSA-r292-9mhp-454m",
+    "GHSA-w8wr-v893-vjvp"
+   ]
+  },
+  "pkg:npm/undici@6.26.0": {
+   "purl": "pkg:npm/undici@6.26.0",
+   "name": "undici",
+   "version": "6.26.0",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-35p6-xmwp-9g52",
+    "GHSA-8xcm-r25x-g524",
+    "GHSA-g8m3-5g58-fq7m",
+    "GHSA-m8rv-5g2x-5cg5",
+    "GHSA-p88m-4jfj-68fv",
+    "GHSA-v3r7-h72x-cjcm",
+    "GHSA-vxpw-j846-p89q"
+   ]
+  },
+  "pkg:npm/undici@7.27.1": {
+   "purl": "pkg:npm/undici@7.27.1",
+   "name": "undici",
+   "version": "7.27.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-35p6-xmwp-9g52",
+    "GHSA-4cwx-7wf7-3272",
+    "GHSA-8xcm-r25x-g524",
+    "GHSA-g8m3-5g58-fq7m",
+    "GHSA-hm92-r4w5-c3mj",
+    "GHSA-jr45-8vmc-qm54",
+    "GHSA-m8rv-5g2x-5cg5",
+    "GHSA-p88m-4jfj-68fv",
+    "GHSA-pr7r-676h-xcf6",
+    "GHSA-v3r7-h72x-cjcm",
+    "GHSA-vmh5-mc38-953g",
+    "GHSA-vxpw-j846-p89q"
+   ]
+  },
+  "pkg:npm/uuid@8.3.2": {
+   "purl": "pkg:npm/uuid@8.3.2",
+   "name": "uuid",
+   "version": "8.3.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-w5hq-g745-h8pq"
+   ]
+  },
+  "pkg:npm/uuid@9.0.1": {
+   "purl": "pkg:npm/uuid@9.0.1",
+   "name": "uuid",
+   "version": "9.0.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-w5hq-g745-h8pq"
+   ]
+  },
+  "pkg:npm/esbuild@0.28.0": {
+   "purl": "pkg:npm/esbuild@0.28.0",
+   "name": "esbuild",
+   "version": "0.28.0",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-g7r4-m6w7-qqqr"
+   ]
+  },
+  "pkg:npm/postcss@8.5.15": {
+   "purl": "pkg:npm/postcss@8.5.15",
+   "name": "postcss",
+   "version": "8.5.15",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-fxqj-rqcc-2cmp",
+    "GHSA-r28c-9q8g-f849"
+   ]
+  },
+  "pkg:npm/react-router@7.17.0": {
+   "purl": "pkg:npm/react-router@7.17.0",
+   "name": "react-router",
+   "version": "7.17.0",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-337j-9hxr-rhxg",
+    "GHSA-chx6-hx7r-mcp5",
+    "GHSA-h8fp-f39c-q6mh",
+    "GHSA-qwww-vcr4-c8h2",
+    "GHSA-wrjc-x8rr-h8h6"
+   ]
+  }
+ },
+ "vuln_details": {
+  "GHSA-frvp-7c67-39w9": {
+   "id": "GHSA-frvp-7c67-39w9",
+   "aliases": [],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Node.js Adapter for Hono: Path traversal in `serve-static` on Windows via encoded backslash (`%5C`)"
+  },
+  "GHSA-m44r-7c5h-m6mj": {
+   "id": "GHSA-m44r-7c5h-m6mj",
+   "aliases": [
+    "CVE-2026-53728"
+   ],
+   "severity": "high",
+   "cvss_score": 7.1,
+   "cvss_version": "3.x",
+   "summary": "Medplum: Improper Validation of Redirect URI in External Auth Callback allows Authorization Code Leakage"
+  },
+  "GHSA-8988-4f7v-96qf": {
+   "id": "GHSA-8988-4f7v-96qf",
+   "aliases": [
+    "CVE-2026-54285"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "OpenTelemetry Core: Unbounded memory allocation in W3C Baggage propagation"
+  },
+  "GHSA-45rx-2jwx-cxfr": {
+   "id": "GHSA-45rx-2jwx-cxfr",
+   "aliases": [
+    "CVE-2026-59892"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "OpenTelemetry JavaScript: Denial of service in `JaegerPropagator` via unhandled exception on a malformed header"
+  },
+  "GHSA-xcpc-8h2w-3j85": {
+   "id": "GHSA-xcpc-8h2w-3j85",
+   "aliases": [
+    "CVE-2026-39244"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "adm-zip: Crafted ZIP file triggers 4GB memory allocation"
+  },
+  "GHSA-vcrf-j523-4mrf": {
+   "id": "GHSA-vcrf-j523-4mrf",
+   "aliases": [
+    "CVE-2026-13760"
+   ],
+   "severity": "high",
+   "cvss_score": 7.3,
+   "cvss_version": "3.x",
+   "summary": "aws-cdk-lib: OS Command Injection in NodejsFunction Docker Bundling"
+  },
+  "GHSA-42h9-826w-cgv3": {
+   "id": "GHSA-42h9-826w-cgv3",
+   "aliases": [
+    "CVE-2026-67313"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: Excessive recursion in formDataToJSON can cause denial of service"
+  },
+  "GHSA-7q8q-rj6j-mhjq": {
+   "id": "GHSA-7q8q-rj6j-mhjq",
+   "aliases": [
+    "CVE-2026-67319"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: Nested axios option objects can consume polluted prototype values"
+  },
+  "GHSA-f4gw-2p7v-4548": {
+   "id": "GHSA-f4gw-2p7v-4548",
+   "aliases": [
+    "CVE-2026-67315"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: NO_PROXY bypass for 0.0.0.0 local addresses in axios"
+  },
+  "GHSA-gcfj-64vw-6mp9": {
+   "id": "GHSA-gcfj-64vw-6mp9",
+   "aliases": [
+    "CVE-2026-67320"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios Node HTTP adapter can use an inherited proxy after interceptor config cloning"
+  },
+  "GHSA-hcpx-6fm6-wx23": {
+   "id": "GHSA-hcpx-6fm6-wx23",
+   "aliases": [
+    "CVE-2026-67321"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios form serializer maxDepth bypass via {} metatoken"
+  },
+  "GHSA-jqh4-m9w3-8hp9": {
+   "id": "GHSA-jqh4-m9w3-8hp9",
+   "aliases": [
+    "CVE-2026-67317"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: Fetch adapter `ReadableStream` uploads bypass `maxBodyLength`"
+  },
+  "GHSA-mmx7-hfxf-jppx": {
+   "id": "GHSA-mmx7-hfxf-jppx",
+   "aliases": [
+    "CVE-2026-67316"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: Prototype pollution gadgets can alter axios request construction"
+  },
+  "GHSA-mwf2-3pr3-8698": {
+   "id": "GHSA-mwf2-3pr3-8698",
+   "aliases": [
+    "CVE-2026-67318"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: HTTP/2 streamed uploads bypass `maxBodyLength`"
+  },
+  "GHSA-pmv8-rq9r-6j72": {
+   "id": "GHSA-pmv8-rq9r-6j72",
+   "aliases": [
+    "CVE-2026-67312"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service"
+  },
+  "GHSA-xj6q-8x83-jv6g": {
+   "id": "GHSA-xj6q-8x83-jv6g",
+   "aliases": [
+    "CVE-2026-67314"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Axios: Prototype pollution auth subfields can inject Basic auth"
+  },
+  "GHSA-v422-hmwv-36x6": {
+   "id": "GHSA-v422-hmwv-36x6",
+   "aliases": [
+    "CVE-2026-12590"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement"
+  },
+  "GHSA-3jxr-9vmj-r5cp": {
+   "id": "GHSA-3jxr-9vmj-r5cp",
+   "aliases": [
+    "CVE-2026-13149"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups"
+  },
+  "GHSA-mh99-v99m-4gvg": {
+   "id": "GHSA-mh99-v99m-4gvg",
+   "aliases": [
+    "CVE-2026-14257"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash"
+  },
+  "GHSA-rgw5-rvv9-x895": {
+   "id": "GHSA-rgw5-rvv9-x895",
+   "aliases": [
+    "CVE-2026-69152"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation"
+  },
+  "GHSA-4c8g-83qw-93j6": {
+   "id": "GHSA-4c8g-83qw-93j6",
+   "aliases": [
+    "CVE-2026-13676"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "fast-uri vulnerable to host confusion via failed IDN canonicalization"
+  },
+  "GHSA-7p8r-x3mc-p8w7": {
+   "id": "GHSA-7p8r-x3mc-p8w7",
+   "aliases": [
+    "CVE-2026-18446"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "fast-uri vulnerable to host confusion via backslash authority introducer"
+  },
+  "GHSA-f65p-4m7j-42xc": {
+   "id": "GHSA-f65p-4m7j-42xc",
+   "aliases": [
+    "CVE-2026-75975"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "fast-uri vulnerable to server-side request forgery via malformed IPv6 normalization"
+  },
+  "GHSA-fph4-wmhf-6fwf": {
+   "id": "GHSA-fph4-wmhf-6fwf",
+   "aliases": [
+    "CVE-2026-75899"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "fast-uri vulnerable to server-side request forgery via repeated hostname percent-decoding"
+  },
+  "GHSA-jqff-g426-hqxp": {
+   "id": "GHSA-jqff-g426-hqxp",
+   "aliases": [
+    "CVE-2026-76172"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "fast-uri vulnerable to host confusion via percent-encoded scheme normalization"
+  },
+  "GHSA-v2hh-gcrm-f6hx": {
+   "id": "GHSA-v2hh-gcrm-f6hx",
+   "aliases": [
+    "CVE-2026-16221"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "fast-uri vulnerable to host confusion via literal backslash authority delimiter"
+  },
+  "GHSA-hmw2-7cc7-3qxx": {
+   "id": "GHSA-hmw2-7cc7-3qxx",
+   "aliases": [
+    "CVE-2026-12143"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "form-data: CRLF injection in form-data via unescaped multipart field names and filenames"
+  },
+  "GHSA-54fx-42gc-7vw4": {
+   "id": "GHSA-54fx-42gc-7vw4",
+   "aliases": [
+    "CVE-2026-71848"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Hono: Algorithmic Complexity DoS in Language Middleware"
+  },
+  "GHSA-79qm-7rj5-m7r9": {
+   "id": "GHSA-79qm-7rj5-m7r9",
+   "aliases": [
+    "CVE-2026-71849"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "Hono: Proxy Helper does not remove response headers listed in the `Connection` header"
+  },
+  "GHSA-88fw-hqm2-52qc": {
+   "id": "GHSA-88fw-hqm2-52qc",
+   "aliases": [
+    "CVE-2026-54290"
+   ],
+   "severity": "high",
+   "cvss_score": 7.1,
+   "cvss_version": "3.x",
+   "summary": "hono: CORS Middleware reflects any Origin with credentials when `origin` defaults to the wildcard"
+  },
+  "GHSA-8j4g-w8fx-2239": {
+   "id": "GHSA-8j4g-w8fx-2239",
+   "aliases": [
+    "CVE-2026-69207"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Hono: ReDoS in CORS middleware via Access-Control-Request-Headers"
+  },
+  "GHSA-f23p-vx2j-j53r": {
+   "id": "GHSA-f23p-vx2j-j53r",
+   "aliases": [
+    "CVE-2026-71850"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.8,
+   "cvss_version": "3.x",
+   "summary": "Hono: `memo()` retains SSR output across requests, leading to cross-user data disclosure"
+  },
+  "GHSA-hvrm-45r6-mjfj": {
+   "id": "GHSA-hvrm-45r6-mjfj",
+   "aliases": [
+    "CVE-2026-59896"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "hono/jsx does not isolate context per request, leading to cross-request data disclosure"
+  },
+  "GHSA-j6c9-x7qj-28xf": {
+   "id": "GHSA-j6c9-x7qj-28xf",
+   "aliases": [
+    "CVE-2026-54287"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "hono: AWS Lambda adapter merges multiple `Set-Cookie` headers into one value, dropping cookies on ALB single-header and Lattice"
+  },
+  "GHSA-rv63-4mwf-qqc2": {
+   "id": "GHSA-rv63-4mwf-qqc2",
+   "aliases": [
+    "CVE-2026-54288"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "hono: Body Limit Middleware can be bypassed on AWS Lambda by understating `Content-Length`"
+  },
+  "GHSA-w62v-xxxg-mg59": {
+   "id": "GHSA-w62v-xxxg-mg59",
+   "aliases": [
+    "CVE-2026-59895"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.1,
+   "cvss_version": "3.x",
+   "summary": "Hono: Server-Side XSS via JSX Escaping Bypass in cx() Utility"
+  },
+  "GHSA-wgpf-jwqj-8h8p": {
+   "id": "GHSA-wgpf-jwqj-8h8p",
+   "aliases": [
+    "CVE-2026-54289"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.8,
+   "cvss_version": "3.x",
+   "summary": "hono: Lambda@Edge adapter keeps only the last value of a repeated request header, dropping the rest"
+  },
+  "GHSA-wwfh-h76j-fc44": {
+   "id": "GHSA-wwfh-h76j-fc44",
+   "aliases": [
+    "CVE-2026-54286"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "hono: Path traversal in `serve-static` on Windows via encoded backslash (`%5C`)"
+  },
+  "GHSA-xgm2-5f3f-mvvc": {
+   "id": "GHSA-xgm2-5f3f-mvvc",
+   "aliases": [
+    "CVE-2026-59897"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.8,
+   "cvss_version": "3.x",
+   "summary": "Hono: API Gateway v1 adapter can drop a distinct repeated request header value during de-duplication"
+  },
+  "GHSA-22jq-vg5j-6vgg": {
+   "id": "GHSA-22jq-vg5j-6vgg",
+   "aliases": [
+    "CVE-2026-54272"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "ip-address: misclassification of IPv4-mapped/NAT64 IPv6 addresses can bypass SSRF and trust-boundary checks"
+  },
+  "GHSA-4xrf-jv44-h6hh": {
+   "id": "GHSA-4xrf-jv44-h6hh",
+   "aliases": [
+    "CVE-2026-69198"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "ip-address: a CIDR suffix on the parsed address suppresses special-use classification and can bypass SSRF and trust-boundary checks"
+  },
+  "GHSA-mwp4-54f8-5fhr": {
+   "id": "GHSA-mwp4-54f8-5fhr",
+   "aliases": [
+    "CVE-2026-69192"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "ip-address: Address4 decodes leading-zero octets as decimal while resolvers decode them as octal, allowing SSRF and trust-boundary bypass"
+  },
+  "GHSA-52cp-r559-cp3m": {
+   "id": "GHSA-52cp-r559-cp3m",
+   "aliases": [
+    "CVE-2026-59869"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "js-yaml: YAML merge-key chains can force quadratic CPU consumption"
+  },
+  "GHSA-5p4m-2wfm-xmqj": {
+   "id": "GHSA-5p4m-2wfm-xmqj",
+   "aliases": [],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) \u2014 CVE-2026-59870 fix not backported"
+  },
+  "GHSA-h67p-54hq-rp68": {
+   "id": "GHSA-h67p-54hq-rp68",
+   "aliases": [
+    "CVE-2026-53550"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases"
+  },
+  "GHSA-p6gq-j5cr-w38f": {
+   "id": "GHSA-p6gq-j5cr-w38f",
+   "aliases": [
+    "CVE-2026-82659"
+   ],
+   "severity": "high",
+   "cvss_score": 7.1,
+   "cvss_version": "3.x",
+   "summary": "Nodemailer: Message-level raw option bypasses disableFileAccess/disableUrlAccess, enabling arbitrary file read and full-response SSRF in the delivered message"
+  },
+  "GHSA-f38q-mgvj-vph7": {
+   "id": "GHSA-f38q-mgvj-vph7",
+   "aliases": [
+    "CVE-2026-54269"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "protobufjs : Schema-derived names can shadow runtime-significant properties"
+  },
+  "GHSA-j3f2-48v5-ccww": {
+   "id": "GHSA-j3f2-48v5-ccww",
+   "aliases": [
+    "CVE-2026-59877"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "protobufjs: Denial of Service via infinite loop in .proto option parsing"
+  },
+  "GHSA-4mjr-xmp4-gh2g": {
+   "id": "GHSA-4mjr-xmp4-gh2g",
+   "aliases": [
+    "CVE-2026-82417"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "qs: Denial of Service via Attacker Controlled isBuffer"
+  },
+  "GHSA-x5fp-wj9c-mxmx": {
+   "id": "GHSA-x5fp-wj9c-mxmx",
+   "aliases": [
+    "CVE-2026-82562"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "qs array-limit bypass via bracket-key comma parsing"
+  },
+  "GHSA-23hp-3jrh-7fpw": {
+   "id": "GHSA-23hp-3jrh-7fpw",
+   "aliases": [
+    "CVE-2026-59873"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Decompression/parse DoS via unlimited input"
+  },
+  "GHSA-8x88-c5mf-7j5w": {
+   "id": "GHSA-8x88-c5mf-7j5w",
+   "aliases": [
+    "CVE-2026-59874"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Negative tar entry size causes infinite loop in archive replace"
+  },
+  "GHSA-gvwx-54wh-qm9j": {
+   "id": "GHSA-gvwx-54wh-qm9j",
+   "aliases": [
+    "CVE-2026-59875"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records"
+  },
+  "GHSA-r292-9mhp-454m": {
+   "id": "GHSA-r292-9mhp-454m",
+   "aliases": [
+    "CVE-2026-73566"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection"
+  },
+  "GHSA-w8wr-v893-vjvp": {
+   "id": "GHSA-w8wr-v893-vjvp",
+   "aliases": [
+    "CVE-2026-59871"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Process crash via PAX numeric path type confusion"
+  },
+  "GHSA-35p6-xmwp-9g52": {
+   "id": "GHSA-35p6-xmwp-9g52",
+   "aliases": [
+    "CVE-2026-6733"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to HTTP response queue poisoning via keep-alive socket reuse"
+  },
+  "GHSA-8xcm-r25x-g524": {
+   "id": "GHSA-8xcm-r25x-g524",
+   "aliases": [
+    "CVE-2026-16728"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.8,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to downstream response desynchronization via retry interceptor"
+  },
+  "GHSA-g8m3-5g58-fq7m": {
+   "id": "GHSA-g8m3-5g58-fq7m",
+   "aliases": [
+    "CVE-2026-11525"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to Set-Cookie SameSite attribute downgrade via permissive substring matching"
+  },
+  "GHSA-m8rv-5g2x-5cg5": {
+   "id": "GHSA-m8rv-5g2x-5cg5",
+   "aliases": [
+    "CVE-2026-15157"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.2,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to CRLF Injection via blob-like body 'type' property"
+  },
+  "GHSA-p88m-4jfj-68fv": {
+   "id": "GHSA-p88m-4jfj-68fv",
+   "aliases": [
+    "CVE-2026-9679"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to HTTP header injection via Set-Cookie percent-decoding"
+  },
+  "GHSA-v3r7-h72x-cjcm": {
+   "id": "GHSA-v3r7-h72x-cjcm",
+   "aliases": [
+    "CVE-2026-16729"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.8,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to cookie attribute injection via unsanitized domain and unparsed setCookie fields"
+  },
+  "GHSA-vxpw-j846-p89q": {
+   "id": "GHSA-vxpw-j846-p89q",
+   "aliases": [
+    "CVE-2026-12151"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "undici WebSocket client vulnerable to denial of service via fragment count bypass"
+  },
+  "GHSA-4cwx-7wf7-3272": {
+   "id": "GHSA-4cwx-7wf7-3272",
+   "aliases": [
+    "CVE-2026-13697"
+   ],
+   "severity": "high",
+   "cvss_score": 7.4,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to cross-user information disclosure and parse-time crash via degenerate private cache directives"
+  },
+  "GHSA-hm92-r4w5-c3mj": {
+   "id": "GHSA-hm92-r4w5-c3mj",
+   "aliases": [
+    "CVE-2026-6734"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to cross-origin request routing via SOCKS5 proxy pool reuse"
+  },
+  "GHSA-jr45-8vmc-qm54": {
+   "id": "GHSA-jr45-8vmc-qm54",
+   "aliases": [
+    "CVE-2026-14643"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to cross-user information disclosure via whitespace around equals in Cache-Control directives"
+  },
+  "GHSA-pr7r-676h-xcf6": {
+   "id": "GHSA-pr7r-676h-xcf6",
+   "aliases": [
+    "CVE-2026-9678"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to cross-user information disclosure via shared cache whitespace bypass"
+  },
+  "GHSA-vmh5-mc38-953g": {
+   "id": "GHSA-vmh5-mc38-953g",
+   "aliases": [
+    "CVE-2026-9697"
+   ],
+   "severity": "high",
+   "cvss_score": 7.4,
+   "cvss_version": "3.x",
+   "summary": "undici vulnerable to TLS certificate validation bypass via dropped requestTls in SOCKS5 ProxyAgent"
+  },
+  "GHSA-w5hq-g745-h8pq": {
+   "id": "GHSA-w5hq-g745-h8pq",
+   "aliases": [
+    "CVE-2026-41907"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "uuid: Missing buffer bounds check in v3/v5/v6 when buf is provided"
+  },
+  "GHSA-g7r4-m6w7-qqqr": {
+   "id": "GHSA-g7r4-m6w7-qqqr",
+   "aliases": [],
+   "severity": "low",
+   "cvss_score": 2.5,
+   "cvss_version": "3.x",
+   "summary": "esbuild allows arbitrary file read when running the development server on Windows"
+  },
+  "GHSA-fxqj-rqcc-2cmp": {
+   "id": "GHSA-fxqj-rqcc-2cmp",
+   "aliases": [
+    "CVE-2026-69153"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset"
+  },
+  "GHSA-r28c-9q8g-f849": {
+   "id": "GHSA-r28c-9q8g-f849",
+   "aliases": [
+    "CVE-2026-73646"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure"
+  },
+  "GHSA-337j-9hxr-rhxg": {
+   "id": "GHSA-337j-9hxr-rhxg",
+   "aliases": [
+    "CVE-2026-53666"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.1,
+   "cvss_version": "3.x",
+   "summary": "React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration"
+  },
+  "GHSA-chx6-hx7r-mcp5": {
+   "id": "GHSA-chx6-hx7r-mcp5",
+   "aliases": [
+    "CVE-2026-55685"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "React Router: Unauthenticated Denial of Service via Inefficient Route Matching"
+  },
+  "GHSA-h8fp-f39c-q6mh": {
+   "id": "GHSA-h8fp-f39c-q6mh",
+   "aliases": [
+    "CVE-2026-53667"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.9,
+   "cvss_version": "3.x",
+   "summary": "React Router: RSCErrorHandler Missing Protocol Validation (XSS)"
+  },
+  "GHSA-qwww-vcr4-c8h2": {
+   "id": "GHSA-qwww-vcr4-c8h2",
+   "aliases": [],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "React Router: RSC Mode CSRF Bypass Allows Action Execution Before 400 Response"
+  },
+  "GHSA-wrjc-x8rr-h8h6": {
+   "id": "GHSA-wrjc-x8rr-h8h6",
+   "aliases": [
+    "CVE-2026-53669"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass)"
+  }
+ },
+ "snapshot_date": "2026-06-09"
+}

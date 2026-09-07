@@ -1,0 +1,2032 @@
+{
+ "system_id": "ehrbase",
+ "n_packages": 99,
+ "n_vulnerable": 17,
+ "vuln_map": {
+  "pkg:maven/org.assertj/assertj-core": {
+   "purl": "pkg:maven/org.assertj/assertj-core",
+   "name": "assertj-core",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-rqfh-9r24-8c9r"
+   ]
+  },
+  "pkg:maven/com.fasterxml.jackson.core/jackson-databind": {
+   "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind",
+   "name": "jackson-databind",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-27xj-rqx5-2255",
+    "GHSA-288c-cq4h-88gq",
+    "GHSA-3pjw-73gf-8qr5",
+    "GHSA-3wrr-7qpf-2prh",
+    "GHSA-3x8x-79m2-3w2w",
+    "GHSA-4gq5-ch57-c2mg",
+    "GHSA-4w82-r329-3q67",
+    "GHSA-57j2-w4cx-62h2",
+    "GHSA-58pp-9c76-5625",
+    "GHSA-5949-rw7g-wx7w",
+    "GHSA-5gvw-p9qm-jgwh",
+    "GHSA-5hh8-q8hv-fr38",
+    "GHSA-5jmj-h7xm-6q6v",
+    "GHSA-5p34-5m6p-p58g",
+    "GHSA-5r5r-6hpj-8gg9",
+    "GHSA-5ww9-j83m-q7qx",
+    "GHSA-645p-88qh-w398",
+    "GHSA-6fpp-rgj9-8rwc",
+    "GHSA-6wqp-v4v6-c87c",
+    "GHSA-758m-v56v-grj4",
+    "GHSA-85cw-hj65-qqv9",
+    "GHSA-89qr-369f-5m5x",
+    "GHSA-8c4j-34r4-xr8g",
+    "GHSA-8w26-6f25-cm9x",
+    "GHSA-95cm-88f5-f2c7",
+    "GHSA-9fxm-vc8v-hj55",
+    "GHSA-9gph-22xh-8x98",
+    "GHSA-9m6f-7xcq-8vf8",
+    "GHSA-9mxf-g3x6-wv74",
+    "GHSA-9vvp-fxw6-jcxr",
+    "GHSA-c265-37vj-cwcc",
+    "GHSA-c2q3-4qrh-fm48",
+    "GHSA-c8hm-7hpq-7jhg",
+    "GHSA-cf6r-3wgc-h863",
+    "GHSA-cggj-fvv3-cqwv",
+    "GHSA-cjjf-94ff-43w7",
+    "GHSA-cmfg-87vq-g5g4",
+    "GHSA-cvm9-fjm9-3572",
+    "GHSA-f3j5-rmmp-3fc5",
+    "GHSA-f9hv-mg5h-xcw9",
+    "GHSA-f9xh-2qgp-cq57",
+    "GHSA-fmmc-742q-jg75",
+    "GHSA-fqwf-pjwf-7vqv",
+    "GHSA-gjmw-vf9h-g25v",
+    "GHSA-gwp4-hfv6-p7hw",
+    "GHSA-gww7-p5w4-wrfv",
+    "GHSA-h3cw-g4mq-c5x2",
+    "GHSA-h4rc-386g-6m85",
+    "GHSA-h592-38cm-4ggp",
+    "GHSA-h822-r4r5-v8jg",
+    "GHSA-hgj6-7826-r7m5",
+    "GHSA-j3rv-43j4-c7qm",
+    "GHSA-j823-4qch-3rgm",
+    "GHSA-jjjh-jjxp-wpff",
+    "GHSA-m6x4-97wx-4q27",
+    "GHSA-mc6h-4qgp-37qh",
+    "GHSA-mhm7-754m-9p8w",
+    "GHSA-mph4-vhrx-mv67",
+    "GHSA-mx7p-6679-8g3q",
+    "GHSA-mx9v-gmh4-mgqw",
+    "GHSA-p43x-xfjf-5jhr",
+    "GHSA-q93h-jc49-78gg",
+    "GHSA-qjw2-hr98-qgfh",
+    "GHSA-qmqc-x3r4-6v39",
+    "GHSA-qr7j-h6gg-jmgc",
+    "GHSA-qxxx-2pp7-5hmx",
+    "GHSA-r3gr-cxrf-hg25",
+    "GHSA-r695-7vr9-jgc2",
+    "GHSA-rcqc-6cw3-h962",
+    "GHSA-rf6r-2c4q-2vwg",
+    "GHSA-rfx6-vp9g-rh7v",
+    "GHSA-rgv9-q543-rqg4",
+    "GHSA-rmj7-2vxq-3g9f",
+    "GHSA-rpr3-cw39-3pxh",
+    "GHSA-v3xw-c963-f5hc",
+    "GHSA-v585-23hc-c647",
+    "GHSA-vfqx-33qm-g869",
+    "GHSA-w3f4-3q6j-rh82",
+    "GHSA-wh8g-3j2c-rqj5",
+    "GHSA-x2w5-5m2g-7h5m"
+   ]
+  },
+  "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-xml": {
+   "purl": "pkg:maven/com.fasterxml.jackson.dataformat/jackson-dataformat-xml",
+   "name": "jackson-dataformat-xml",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-7c2r-3jqf-c9rw",
+    "GHSA-hmq6-frv3-4727"
+   ]
+  },
+  "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310": {
+   "purl": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310",
+   "name": "jackson-datatype-jsr310",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-h4x4-5qp2-wp46"
+   ]
+  },
+  "pkg:maven/com.jayway.jsonpath/json-path": {
+   "purl": "pkg:maven/com.jayway.jsonpath/json-path",
+   "name": "json-path",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-pfh2-hfmq-phg5"
+   ]
+  },
+  "pkg:maven/net.minidev/json-smart": {
+   "purl": "pkg:maven/net.minidev/json-smart",
+   "name": "json-smart",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-493p-pfq6-5258",
+    "GHSA-fg2v-w576-w4v3",
+    "GHSA-pq2g-wx69-c263",
+    "GHSA-v528-7hrm-frqp"
+   ]
+  },
+  "pkg:maven/org.postgresql/postgresql": {
+   "purl": "pkg:maven/org.postgresql/postgresql",
+   "name": "postgresql",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-24rp-q3w6-vc56",
+    "GHSA-562r-vg33-8x8h",
+    "GHSA-673j-qm5f-xpv8",
+    "GHSA-727h-hrw8-jg8q",
+    "GHSA-88cc-g835-76rp",
+    "GHSA-98qh-xjc8-98pq",
+    "GHSA-h86w-m5rm-xr33",
+    "GHSA-hq9p-pm7w-8p54",
+    "GHSA-j92g-9f8w-j867",
+    "GHSA-r38f-c4h4-hqq2",
+    "GHSA-v7wg-cpwc-24m4"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-beans": {
+   "purl": "pkg:maven/org.springframework/spring-beans",
+   "name": "spring-beans",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-36p3-wjmg-h94x",
+    "GHSA-hh26-6xwr-ggv7"
+   ]
+  },
+  "pkg:maven/org.springframework.boot/spring-boot": {
+   "purl": "pkg:maven/org.springframework.boot/spring-boot",
+   "name": "spring-boot",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-8v8j-3hxp-93wr",
+    "GHSA-cm59-pr5q-cw85",
+    "GHSA-rc42-6c7j-7h5r",
+    "GHSA-wwpq-f5c3-7hvx",
+    "GHSA-xx65-cc7g-9pfp"
+   ]
+  },
+  "pkg:maven/org.springframework.boot/spring-boot-starter-actuator": {
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-actuator",
+   "name": "spring-boot-starter-actuator",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-8hfc-fq58-r658",
+    "GHSA-mgvc-8q2h-5pgc"
+   ]
+  },
+  "pkg:maven/org.springframework.boot/spring-boot-starter-web": {
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-web",
+   "name": "spring-boot-starter-web",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-36p3-wjmg-h94x"
+   ]
+  },
+  "pkg:maven/org.springframework.boot/spring-boot-starter-webflux": {
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-starter-webflux",
+   "name": "spring-boot-starter-webflux",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-36p3-wjmg-h94x"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-context": {
+   "purl": "pkg:maven/org.springframework/spring-context",
+   "name": "spring-context",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-4gc7-5j7h-4qph",
+    "GHSA-4wp7-92pw-q264",
+    "GHSA-g5mm-vmx4-3rg7"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-core": {
+   "purl": "pkg:maven/org.springframework/spring-core",
+   "name": "spring-core",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-4487-x383-qpph",
+    "GHSA-45vg-2v73-vm62",
+    "GHSA-659m-px2c-25wj",
+    "GHSA-6gf2-pvqw-37ph",
+    "GHSA-8crv-49fr-2h6j",
+    "GHSA-cxrj-66c5-9fmh",
+    "GHSA-f26x-pr96-vw86",
+    "GHSA-f866-m9mv-2xr3",
+    "GHSA-ffvq-7w96-97p7",
+    "GHSA-g8hw-794c-4j9g",
+    "GHSA-jmp9-x22r-554x",
+    "GHSA-pgf9-h69p-pcgf",
+    "GHSA-r4q3-7g4q-x89m",
+    "GHSA-rcpf-vj53-7h2m",
+    "GHSA-rfmp-97jj-h8m6",
+    "GHSA-rhcg-rwhx-qj3j",
+    "GHSA-v596-fwhq-8x48",
+    "GHSA-wjjr-h4wh-w6vv",
+    "GHSA-wv88-pf73-x22p"
+   ]
+  },
+  "pkg:maven/org.springframework.security/spring-security-oauth2-jose": {
+   "purl": "pkg:maven/org.springframework.security/spring-security-oauth2-jose",
+   "name": "spring-security-oauth2-jose",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-27xw-p8v6-9jjr",
+    "GHSA-cvc6-q2cp-2xhw"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-web": {
+   "purl": "pkg:maven/org.springframework/spring-web",
+   "name": "spring-web",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-2rmj-mq67-h97g",
+    "GHSA-2wrp-6fg6-hmc5",
+    "GHSA-4gc7-5j7h-4qph",
+    "GHSA-4wrc-f8pq-fpqp",
+    "GHSA-6r3c-xf4w-jxjm",
+    "GHSA-6v7w-535j-rq5m",
+    "GHSA-7m2p-62gw-p8qq",
+    "GHSA-9gcm-f4x3-8jpw",
+    "GHSA-ccgv-vj62-xf9h",
+    "GHSA-g6hf-f9cq-q7w7",
+    "GHSA-gfwj-fwqj-fp3v",
+    "GHSA-hgjh-9rj2-g67j",
+    "GHSA-xjrf-8x4f-43h4"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-webmvc": {
+   "purl": "pkg:maven/org.springframework/spring-webmvc",
+   "name": "spring-webmvc",
+   "version": "UNKNOWN",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-2m8h-fgr8-2q9w",
+    "GHSA-36p3-wjmg-h94x",
+    "GHSA-3chg-m5w7-qfv5",
+    "GHSA-4773-3jfm-qmx3",
+    "GHSA-6hcq-hmm3-jj3c",
+    "GHSA-6p4f-wcwh-5vvm",
+    "GHSA-72pg-x5f8-j25j",
+    "GHSA-7phw-cxx7-q9vq",
+    "GHSA-7pm4-g2qj-j85x",
+    "GHSA-8cmm-qj8g-fcp6",
+    "GHSA-8wx2-9q48-vm9r",
+    "GHSA-957g-f97v-vppc",
+    "GHSA-cjpg-rgq5-fr37",
+    "GHSA-cx7f-g6mp-7hqm",
+    "GHSA-f93f-g33r-8pcp",
+    "GHSA-ff7p-jqjm-v66h",
+    "GHSA-g5vr-rgqm-vf78",
+    "GHSA-h3qp-gqrc-q736",
+    "GHSA-hhm4-hwq6-3c6w",
+    "GHSA-mq64-j8f9-9gcj",
+    "GHSA-r936-gwx5-v52f",
+    "GHSA-v94h-hvhg-mf9h",
+    "GHSA-w3c8-7r8f-9jp8",
+    "GHSA-wg35-8jpf-2xv3",
+    "GHSA-x23c-287f-qqv5"
+   ]
+  }
+ },
+ "vuln_details": {
+  "GHSA-rqfh-9r24-8c9r": {
+   "id": "GHSA-rqfh-9r24-8c9r",
+   "aliases": [
+    "CVE-2026-24400"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "AssertJ has XML External Entity (XXE) vulnerability when parsing untrusted XML via isXmlEqualTo assertion"
+  },
+  "GHSA-27xj-rqx5-2255": {
+   "id": "GHSA-27xj-rqx5-2255",
+   "aliases": [
+    "CVE-2020-11619"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-288c-cq4h-88gq": {
+   "id": "GHSA-288c-cq4h-88gq",
+   "aliases": [
+    "CVE-2020-25649"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "XML External Entity (XXE) Injection in Jackson Databind"
+  },
+  "GHSA-3pjw-73gf-8qr5": {
+   "id": "GHSA-3pjw-73gf-8qr5",
+   "aliases": [
+    "CVE-2026-59888"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind: @JsonIgnore on a Record property is bypassed with a PropertyNamingStrategy"
+  },
+  "GHSA-3wrr-7qpf-2prh": {
+   "id": "GHSA-3wrr-7qpf-2prh",
+   "aliases": [
+    "CVE-2026-50193"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind: Deeply nested JsonNode throws StackOverflowError for toString()"
+  },
+  "GHSA-3x8x-79m2-3w2w": {
+   "id": "GHSA-3x8x-79m2-3w2w",
+   "aliases": [
+    "CVE-2021-46877"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind possible Denial of Service if using JDK serialization to serialize JsonNode"
+  },
+  "GHSA-4gq5-ch57-c2mg": {
+   "id": "GHSA-4gq5-ch57-c2mg",
+   "aliases": [
+    "CVE-2018-14719"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Arbitrary Code Execution in jackson-databind"
+  },
+  "GHSA-4w82-r329-3q67": {
+   "id": "GHSA-4w82-r329-3q67",
+   "aliases": [
+    "CVE-2020-8840"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data in jackson-databind"
+  },
+  "GHSA-57j2-w4cx-62h2": {
+   "id": "GHSA-57j2-w4cx-62h2",
+   "aliases": [
+    "CVE-2020-36518"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Deeply nested json in jackson-databind"
+  },
+  "GHSA-58pp-9c76-5625": {
+   "id": "GHSA-58pp-9c76-5625",
+   "aliases": [
+    "CVE-2020-11112"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-5949-rw7g-wx7w": {
+   "id": "GHSA-5949-rw7g-wx7w",
+   "aliases": [
+    "BIT-nifi-2021-20190",
+    "CVE-2021-20190"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in jackson-databind"
+  },
+  "GHSA-5gvw-p9qm-jgwh": {
+   "id": "GHSA-5gvw-p9qm-jgwh",
+   "aliases": [
+    "CVE-2026-59889"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind: @JsonView bypassed for @JsonUnwrapped container properties on deserialization"
+  },
+  "GHSA-5hh8-q8hv-fr38": {
+   "id": "GHSA-5hh8-q8hv-fr38",
+   "aliases": [
+    "CVE-2026-54517"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind has @JsonView bypass for setterless creator properties"
+  },
+  "GHSA-5jmj-h7xm-6q6v": {
+   "id": "GHSA-5jmj-h7xm-6q6v",
+   "aliases": [
+    "CVE-2026-54515"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind has case-insensitive deserialization bypasses per-property @JsonIgnoreProperties"
+  },
+  "GHSA-5p34-5m6p-p58g": {
+   "id": "GHSA-5p34-5m6p-p58g",
+   "aliases": [
+    "CVE-2020-9546"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-5r5r-6hpj-8gg9": {
+   "id": "GHSA-5r5r-6hpj-8gg9",
+   "aliases": [
+    "CVE-2020-35728"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Serialization gadget exploit in jackson-databind"
+  },
+  "GHSA-5ww9-j83m-q7qx": {
+   "id": "GHSA-5ww9-j83m-q7qx",
+   "aliases": [
+    "CVE-2019-12086"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Information exposure in FasterXML jackson-databind"
+  },
+  "GHSA-645p-88qh-w398": {
+   "id": "GHSA-645p-88qh-w398",
+   "aliases": [
+    "CVE-2018-14718"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Arbitrary Code Execution in jackson-databind"
+  },
+  "GHSA-6fpp-rgj9-8rwc": {
+   "id": "GHSA-6fpp-rgj9-8rwc",
+   "aliases": [
+    "CVE-2019-14379"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in FasterXML jackson-databind"
+  },
+  "GHSA-6wqp-v4v6-c87c": {
+   "id": "GHSA-6wqp-v4v6-c87c",
+   "aliases": [
+    "CVE-2018-12023"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data"
+  },
+  "GHSA-758m-v56v-grj4": {
+   "id": "GHSA-758m-v56v-grj4",
+   "aliases": [
+    "CVE-2020-10969"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-85cw-hj65-qqv9": {
+   "id": "GHSA-85cw-hj65-qqv9",
+   "aliases": [
+    "CVE-2019-16335"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Polymorphic Typing issue in FasterXML jackson-databind"
+  },
+  "GHSA-89qr-369f-5m5x": {
+   "id": "GHSA-89qr-369f-5m5x",
+   "aliases": [
+    "CVE-2020-36182"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-8c4j-34r4-xr8g": {
+   "id": "GHSA-8c4j-34r4-xr8g",
+   "aliases": [
+    "CVE-2020-36180"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-8w26-6f25-cm9x": {
+   "id": "GHSA-8w26-6f25-cm9x",
+   "aliases": [
+    "CVE-2020-36185"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-95cm-88f5-f2c7": {
+   "id": "GHSA-95cm-88f5-f2c7",
+   "aliases": [
+    "CVE-2020-10672"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-9fxm-vc8v-hj55": {
+   "id": "GHSA-9fxm-vc8v-hj55",
+   "aliases": [
+    "CVE-2026-54516"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind's renamed @JsonIgnore'd setters can deserialize via private fields"
+  },
+  "GHSA-9gph-22xh-8x98": {
+   "id": "GHSA-9gph-22xh-8x98",
+   "aliases": [
+    "CVE-2020-36179"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-9m6f-7xcq-8vf8": {
+   "id": "GHSA-9m6f-7xcq-8vf8",
+   "aliases": [
+    "CVE-2020-36183"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-9mxf-g3x6-wv74": {
+   "id": "GHSA-9mxf-g3x6-wv74",
+   "aliases": [
+    "CVE-2018-14721"
+   ],
+   "severity": "critical",
+   "cvss_score": 10.0,
+   "cvss_version": "3.x",
+   "summary": "Server-Side Request Forgery (SSRF) in jackson-databind"
+  },
+  "GHSA-9vvp-fxw6-jcxr": {
+   "id": "GHSA-9vvp-fxw6-jcxr",
+   "aliases": [
+    "CVE-2020-11113"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-c265-37vj-cwcc": {
+   "id": "GHSA-c265-37vj-cwcc",
+   "aliases": [
+    "CVE-2020-14062"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in Jackson Databind"
+  },
+  "GHSA-c2q3-4qrh-fm48": {
+   "id": "GHSA-c2q3-4qrh-fm48",
+   "aliases": [
+    "CVE-2020-14061"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in Jackson Databind"
+  },
+  "GHSA-c8hm-7hpq-7jhg": {
+   "id": "GHSA-c8hm-7hpq-7jhg",
+   "aliases": [
+    "CVE-2018-19362"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "com.fasterxml.jackson.core:jackson-databind vulnerable to Deserialization of Untrusted Data"
+  },
+  "GHSA-cf6r-3wgc-h863": {
+   "id": "GHSA-cf6r-3wgc-h863",
+   "aliases": [
+    "CVE-2019-14892"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Polymorphic deserialization of malicious object in jackson-databind"
+  },
+  "GHSA-cggj-fvv3-cqwv": {
+   "id": "GHSA-cggj-fvv3-cqwv",
+   "aliases": [
+    "CVE-2018-7489"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "FasterXML jackson-databind allows unauthenticated remote code execution "
+  },
+  "GHSA-cjjf-94ff-43w7": {
+   "id": "GHSA-cjjf-94ff-43w7",
+   "aliases": [
+    "CVE-2018-12022"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind Deserialization of Untrusted Data vulnerability"
+  },
+  "GHSA-cmfg-87vq-g5g4": {
+   "id": "GHSA-cmfg-87vq-g5g4",
+   "aliases": [
+    "CVE-2019-12814"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in FasterXML jackson-databind"
+  },
+  "GHSA-cvm9-fjm9-3572": {
+   "id": "GHSA-cvm9-fjm9-3572",
+   "aliases": [
+    "CVE-2020-36181"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-f3j5-rmmp-3fc5": {
+   "id": "GHSA-f3j5-rmmp-3fc5",
+   "aliases": [
+    "CVE-2019-17267"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Improper Input Validation in jackson-databind"
+  },
+  "GHSA-f9hv-mg5h-xcw9": {
+   "id": "GHSA-f9hv-mg5h-xcw9",
+   "aliases": [
+    "CVE-2018-19360"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data in jackson-databind due to polymorphic deserialization"
+  },
+  "GHSA-f9xh-2qgp-cq57": {
+   "id": "GHSA-f9xh-2qgp-cq57",
+   "aliases": [
+    "CVE-2020-36188"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-fmmc-742q-jg75": {
+   "id": "GHSA-fmmc-742q-jg75",
+   "aliases": [
+    "CVE-2019-16943"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind polymorphic typing issue"
+  },
+  "GHSA-fqwf-pjwf-7vqv": {
+   "id": "GHSA-fqwf-pjwf-7vqv",
+   "aliases": [
+    "CVE-2020-10673"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-gjmw-vf9h-g25v": {
+   "id": "GHSA-gjmw-vf9h-g25v",
+   "aliases": [
+    "CVE-2019-17531"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind polymorphic typing issue"
+  },
+  "GHSA-gwp4-hfv6-p7hw": {
+   "id": "GHSA-gwp4-hfv6-p7hw",
+   "aliases": [
+    "CVE-2019-14439"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in FasterXML jackson-databind"
+  },
+  "GHSA-gww7-p5w4-wrfv": {
+   "id": "GHSA-gww7-p5w4-wrfv",
+   "aliases": [
+    "CVE-2019-20330"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data in jackson-databind"
+  },
+  "GHSA-h3cw-g4mq-c5x2": {
+   "id": "GHSA-h3cw-g4mq-c5x2",
+   "aliases": [
+    "CVE-2020-24616"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Code Injection in jackson-databind"
+  },
+  "GHSA-h4rc-386g-6m85": {
+   "id": "GHSA-h4rc-386g-6m85",
+   "aliases": [
+    "CVE-2020-11620"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-h592-38cm-4ggp": {
+   "id": "GHSA-h592-38cm-4ggp",
+   "aliases": [
+    "CVE-2017-15095"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind vulnerable to deserialization flaw leading to unauthenticated remote code execution"
+  },
+  "GHSA-h822-r4r5-v8jg": {
+   "id": "GHSA-h822-r4r5-v8jg",
+   "aliases": [
+    "CVE-2019-14540"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Polymorphic Typing issue in FasterXML jackson-databind"
+  },
+  "GHSA-hgj6-7826-r7m5": {
+   "id": "GHSA-hgj6-7826-r7m5",
+   "aliases": [
+    "CVE-2026-54514"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind: InetSocketAddress deserialization triggers eager DNS resolution (SSRF)"
+  },
+  "GHSA-j3rv-43j4-c7qm": {
+   "id": "GHSA-j3rv-43j4-c7qm",
+   "aliases": [
+    "CVE-2026-54512"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind has a PolymorphicTypeValidator bypass via generic type parameters that allows arbitrary class instantiation"
+  },
+  "GHSA-j823-4qch-3rgm": {
+   "id": "GHSA-j823-4qch-3rgm",
+   "aliases": [
+    "CVE-2020-14060"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in Jackson Databind"
+  },
+  "GHSA-jjjh-jjxp-wpff": {
+   "id": "GHSA-jjjh-jjxp-wpff",
+   "aliases": [
+    "CVE-2022-42003"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Uncontrolled Resource Consumption in Jackson-databind"
+  },
+  "GHSA-m6x4-97wx-4q27": {
+   "id": "GHSA-m6x4-97wx-4q27",
+   "aliases": [
+    "CVE-2020-36184"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-mc6h-4qgp-37qh": {
+   "id": "GHSA-mc6h-4qgp-37qh",
+   "aliases": [
+    "CVE-2020-14195"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of untrusted data in Jackson Databind"
+  },
+  "GHSA-mhm7-754m-9p8w": {
+   "id": "GHSA-mhm7-754m-9p8w",
+   "aliases": [],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind: `@JsonView` bypass for creator properties with `@JsonTypeInfo(include=As.EXTERNAL_PROPERTY)`"
+  },
+  "GHSA-mph4-vhrx-mv67": {
+   "id": "GHSA-mph4-vhrx-mv67",
+   "aliases": [
+    "CVE-2019-12384"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data in FasterXML jackson-databind"
+  },
+  "GHSA-mx7p-6679-8g3q": {
+   "id": "GHSA-mx7p-6679-8g3q",
+   "aliases": [
+    "CVE-2019-16942"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Polymorphic Typing in FasterXML jackson-databind"
+  },
+  "GHSA-mx9v-gmh4-mgqw": {
+   "id": "GHSA-mx9v-gmh4-mgqw",
+   "aliases": [
+    "CVE-2018-19361"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data in jackson-databind"
+  },
+  "GHSA-p43x-xfjf-5jhr": {
+   "id": "GHSA-p43x-xfjf-5jhr",
+   "aliases": [
+    "CVE-2020-9548"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-q93h-jc49-78gg": {
+   "id": "GHSA-q93h-jc49-78gg",
+   "aliases": [
+    "CVE-2020-9547"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-qjw2-hr98-qgfh": {
+   "id": "GHSA-qjw2-hr98-qgfh",
+   "aliases": [
+    "CVE-2020-24750"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-qmqc-x3r4-6v39": {
+   "id": "GHSA-qmqc-x3r4-6v39",
+   "aliases": [
+    "CVE-2019-14893"
+   ],
+   "severity": "high",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Polymorphic deserialization of malicious object in jackson-databind"
+  },
+  "GHSA-qr7j-h6gg-jmgc": {
+   "id": "GHSA-qr7j-h6gg-jmgc",
+   "aliases": [
+    "CVE-2018-11307"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data in jackson-databind"
+  },
+  "GHSA-qxxx-2pp7-5hmx": {
+   "id": "GHSA-qxxx-2pp7-5hmx",
+   "aliases": [
+    "CVE-2017-7525"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind is vulnerable to a deserialization flaw"
+  },
+  "GHSA-r3gr-cxrf-hg25": {
+   "id": "GHSA-r3gr-cxrf-hg25",
+   "aliases": [
+    "CVE-2020-35491"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Serialization gadgets exploit in jackson-databind"
+  },
+  "GHSA-r695-7vr9-jgc2": {
+   "id": "GHSA-r695-7vr9-jgc2",
+   "aliases": [
+    "CVE-2020-36187"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-rcqc-6cw3-h962": {
+   "id": "GHSA-rcqc-6cw3-h962",
+   "aliases": [
+    "CVE-2026-54518"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind has a @JsonView bypass for unwrapped creator parameters"
+  },
+  "GHSA-rf6r-2c4q-2vwg": {
+   "id": "GHSA-rf6r-2c4q-2vwg",
+   "aliases": [
+    "CVE-2020-10968"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-rfx6-vp9g-rh7v": {
+   "id": "GHSA-rfx6-vp9g-rh7v",
+   "aliases": [
+    "CVE-2017-17485"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind vulnerable to remote code execution due to incorrect deserialization and blocklist bypass"
+  },
+  "GHSA-rgv9-q543-rqg4": {
+   "id": "GHSA-rgv9-q543-rqg4",
+   "aliases": [
+    "CVE-2022-42004"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Uncontrolled Resource Consumption in FasterXML jackson-databind"
+  },
+  "GHSA-rmj7-2vxq-3g9f": {
+   "id": "GHSA-rmj7-2vxq-3g9f",
+   "aliases": [
+    "CVE-2026-54513"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind has an array subtype allowlist bypass in BasicPolymorphicTypeValidator (allowIfSubTypeIsArray)"
+  },
+  "GHSA-rpr3-cw39-3pxh": {
+   "id": "GHSA-rpr3-cw39-3pxh",
+   "aliases": [
+    "CVE-2020-10650"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind vulnerable to unsafe deserialization"
+  },
+  "GHSA-v3xw-c963-f5hc": {
+   "id": "GHSA-v3xw-c963-f5hc",
+   "aliases": [
+    "CVE-2020-11111"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-databind mishandles the interaction between serialization gadgets and typing"
+  },
+  "GHSA-v585-23hc-c647": {
+   "id": "GHSA-v585-23hc-c647",
+   "aliases": [
+    "CVE-2020-36186"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-vfqx-33qm-g869": {
+   "id": "GHSA-vfqx-33qm-g869",
+   "aliases": [
+    "CVE-2020-36189"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Unsafe Deserialization in jackson-databind"
+  },
+  "GHSA-w3f4-3q6j-rh82": {
+   "id": "GHSA-w3f4-3q6j-rh82",
+   "aliases": [
+    "CVE-2018-5968"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Deserialization of Untrusted Data in jackson-databind"
+  },
+  "GHSA-wh8g-3j2c-rqj5": {
+   "id": "GHSA-wh8g-3j2c-rqj5",
+   "aliases": [
+    "CVE-2020-35490"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Serialization gadgets exploit in jackson-databind"
+  },
+  "GHSA-x2w5-5m2g-7h5m": {
+   "id": "GHSA-x2w5-5m2g-7h5m",
+   "aliases": [
+    "CVE-2018-14720"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "XML External Entity Reference (XXE) in jackson-databind"
+  },
+  "GHSA-7c2r-3jqf-c9rw": {
+   "id": "GHSA-7c2r-3jqf-c9rw",
+   "aliases": [
+    "CVE-2016-7051"
+   ],
+   "severity": "high",
+   "cvss_score": 8.6,
+   "cvss_version": "3.x",
+   "summary": "jackson-dataformat-xml vulnerable to server side request forgery (SSRF)"
+  },
+  "GHSA-hmq6-frv3-4727": {
+   "id": "GHSA-hmq6-frv3-4727",
+   "aliases": [
+    "CVE-2016-3720"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "jackson-dataformat-xml vulnerable to XML external entity (XXE)"
+  },
+  "GHSA-h4x4-5qp2-wp46": {
+   "id": "GHSA-h4x4-5qp2-wp46",
+   "aliases": [
+    "CVE-2018-1000873"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Moderate severity vulnerability that affects com.fasterxml.jackson.datatype:jackson-datatype-jsr353"
+  },
+  "GHSA-pfh2-hfmq-phg5": {
+   "id": "GHSA-pfh2-hfmq-phg5",
+   "aliases": [
+    "CVE-2023-51074"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "json-path Out-of-bounds Write vulnerability"
+  },
+  "GHSA-493p-pfq6-5258": {
+   "id": "GHSA-493p-pfq6-5258",
+   "aliases": [
+    "CVE-2023-1370"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "json-smart Uncontrolled Recursion vulnerability"
+  },
+  "GHSA-fg2v-w576-w4v3": {
+   "id": "GHSA-fg2v-w576-w4v3",
+   "aliases": [
+    "CVE-2021-31684"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Out of bounds read in json-smart"
+  },
+  "GHSA-pq2g-wx69-c263": {
+   "id": "GHSA-pq2g-wx69-c263",
+   "aliases": [
+    "CVE-2024-57699"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Netplex Json-smart Uncontrolled Recursion vulnerability"
+  },
+  "GHSA-v528-7hrm-frqp": {
+   "id": "GHSA-v528-7hrm-frqp",
+   "aliases": [
+    "CVE-2021-27568"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Improper Check for Unusual or Exceptional Conditions in json-smart"
+  },
+  "GHSA-24rp-q3w6-vc56": {
+   "id": "GHSA-24rp-q3w6-vc56",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2024-1597",
+    "CVE-2024-1597"
+   ],
+   "severity": "critical",
+   "cvss_score": 10.0,
+   "cvss_version": "3.x",
+   "summary": "org.postgresql:postgresql vulnerable to SQL Injection via line comment generation"
+  },
+  "GHSA-562r-vg33-8x8h": {
+   "id": "GHSA-562r-vg33-8x8h",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2022-41946",
+    "CVE-2022-41946"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.7,
+   "cvss_version": "3.x",
+   "summary": "TemporaryFolder on unix-like systems does not limit access to created files"
+  },
+  "GHSA-673j-qm5f-xpv8": {
+   "id": "GHSA-673j-qm5f-xpv8",
+   "aliases": [],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "pgjdbc Arbitrary File Write Vulnerability"
+  },
+  "GHSA-727h-hrw8-jg8q": {
+   "id": "GHSA-727h-hrw8-jg8q",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2022-26520",
+    "CVE-2022-26520"
+   ],
+   "severity": "low",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Path traversal in org.postgresql:postgresql"
+  },
+  "GHSA-88cc-g835-76rp": {
+   "id": "GHSA-88cc-g835-76rp",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2020-13692",
+    "CVE-2020-13692"
+   ],
+   "severity": "high",
+   "cvss_score": 7.7,
+   "cvss_version": "3.x",
+   "summary": "Improper Restriction of XML External Entity Reference"
+  },
+  "GHSA-98qh-xjc8-98pq": {
+   "id": "GHSA-98qh-xjc8-98pq",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2026-42198",
+    "CVE-2026-42198"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "pgjdbc: Unbounded PBKDF2 iterations in SCRAM authentication allows CPU exhaustion DoS"
+  },
+  "GHSA-h86w-m5rm-xr33": {
+   "id": "GHSA-h86w-m5rm-xr33",
+   "aliases": [
+    "CVE-2012-1618"
+   ],
+   "severity": "high",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Unescaped parameters in the PostgreSQL JDBC driver"
+  },
+  "GHSA-hq9p-pm7w-8p54": {
+   "id": "GHSA-hq9p-pm7w-8p54",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2025-49146",
+    "CVE-2025-49146"
+   ],
+   "severity": "high",
+   "cvss_score": 8.2,
+   "cvss_version": "3.x",
+   "summary": "pgjdbc Client Allows Fallback to Insecure Authentication Despite channelBinding=require Configuration"
+  },
+  "GHSA-j92g-9f8w-j867": {
+   "id": "GHSA-j92g-9f8w-j867",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2026-54291",
+    "CVE-2026-54291"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "PostgreSQL JDBC Driver: Silent channel-binding authentication downgrade via unsupported certificate algorithms"
+  },
+  "GHSA-r38f-c4h4-hqq2": {
+   "id": "GHSA-r38f-c4h4-hqq2",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2022-31197",
+    "CVE-2022-31197"
+   ],
+   "severity": "high",
+   "cvss_score": 7.1,
+   "cvss_version": "3.x",
+   "summary": "PostgreSQL JDBC Driver SQL Injection in ResultSet.refreshRow() with malicious column names"
+  },
+  "GHSA-v7wg-cpwc-24m4": {
+   "id": "GHSA-v7wg-cpwc-24m4",
+   "aliases": [
+    "BIT-postgresql-jdbc-driver-2022-21724",
+    "CVE-2022-21724"
+   ],
+   "severity": "high",
+   "cvss_score": 7.0,
+   "cvss_version": "3.x",
+   "summary": "pgjdbc Does Not Check Class Instantiation when providing Plugin Classes"
+  },
+  "GHSA-36p3-wjmg-h94x": {
+   "id": "GHSA-36p3-wjmg-h94x",
+   "aliases": [
+    "CVE-2022-22965"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Remote Code Execution in Spring Framework"
+  },
+  "GHSA-hh26-6xwr-ggv7": {
+   "id": "GHSA-hh26-6xwr-ggv7",
+   "aliases": [
+    "CVE-2022-22970"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Denial of service in Spring Framework"
+  },
+  "GHSA-8v8j-3hxp-93wr": {
+   "id": "GHSA-8v8j-3hxp-93wr",
+   "aliases": [
+    "CVE-2026-40976"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot's default security filter chain has no authorization rule with Actuator but without Health"
+  },
+  "GHSA-cm59-pr5q-cw85": {
+   "id": "GHSA-cm59-pr5q-cw85",
+   "aliases": [
+    "CVE-2022-27772"
+   ],
+   "severity": "high",
+   "cvss_score": 7.8,
+   "cvss_version": "3.x",
+   "summary": "Temporary Directory Hijacking to Local Privilege Escalation Vulnerability in org.springframework.boot:spring-boot"
+  },
+  "GHSA-rc42-6c7j-7h5r": {
+   "id": "GHSA-rc42-6c7j-7h5r",
+   "aliases": [
+    "CVE-2025-22235"
+   ],
+   "severity": "high",
+   "cvss_score": 7.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot EndpointRequest.to() creates wrong matcher if actuator endpoint is not exposed"
+  },
+  "GHSA-wwpq-f5c3-7hvx": {
+   "id": "GHSA-wwpq-f5c3-7hvx",
+   "aliases": [
+    "CVE-2026-40973"
+   ],
+   "severity": "high",
+   "cvss_score": 7.0,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot accepts predictable temp directory without ownership verification"
+  },
+  "GHSA-xx65-cc7g-9pfp": {
+   "id": "GHSA-xx65-cc7g-9pfp",
+   "aliases": [
+    "CVE-2018-1196"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Moderate severity vulnerability that affects org.springframework.boot:spring-boot"
+  },
+  "GHSA-8hfc-fq58-r658": {
+   "id": "GHSA-8hfc-fq58-r658",
+   "aliases": [
+    "CVE-2026-22731"
+   ],
+   "severity": "high",
+   "cvss_score": 8.2,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot has an Authentication Bypass under Actuator Health groups paths"
+  },
+  "GHSA-mgvc-8q2h-5pgc": {
+   "id": "GHSA-mgvc-8q2h-5pgc",
+   "aliases": [
+    "CVE-2026-22733"
+   ],
+   "severity": "high",
+   "cvss_score": 8.2,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot has an Authentication Bypass under Actuator CloudFoundry endpoints"
+  },
+  "GHSA-4gc7-5j7h-4qph": {
+   "id": "GHSA-4gc7-5j7h-4qph",
+   "aliases": [
+    "CVE-2024-38820"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework DataBinder Case Sensitive Match Exception"
+  },
+  "GHSA-4wp7-92pw-q264": {
+   "id": "GHSA-4wp7-92pw-q264",
+   "aliases": [
+    "CVE-2025-22233"
+   ],
+   "severity": "low",
+   "cvss_score": 3.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework DataBinder Case Sensitive Match Exception"
+  },
+  "GHSA-g5mm-vmx4-3rg7": {
+   "id": "GHSA-g5mm-vmx4-3rg7",
+   "aliases": [
+    "CVE-2022-22968"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Improper handling of case sensitivity in Spring Framework"
+  },
+  "GHSA-4487-x383-qpph": {
+   "id": "GHSA-4487-x383-qpph",
+   "aliases": [
+    "CVE-2018-1272"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Possible privilege escalation in org.springframework:spring-core"
+  },
+  "GHSA-45vg-2v73-vm62": {
+   "id": "GHSA-45vg-2v73-vm62",
+   "aliases": [
+    "CVE-2015-0201"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Moderate severity vulnerability that affects org.springframework:spring-core"
+  },
+  "GHSA-659m-px2c-25wj": {
+   "id": "GHSA-659m-px2c-25wj",
+   "aliases": [
+    "CVE-2026-41848"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Denial of Service via AntPathMatcher"
+  },
+  "GHSA-6gf2-pvqw-37ph": {
+   "id": "GHSA-6gf2-pvqw-37ph",
+   "aliases": [
+    "CVE-2021-22060"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.3,
+   "cvss_version": "3.x",
+   "summary": "Log entry injection in Spring Framework"
+  },
+  "GHSA-8crv-49fr-2h6j": {
+   "id": "GHSA-8crv-49fr-2h6j",
+   "aliases": [
+    "CVE-2016-5007"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Security and Spring Framework may not recognize certain paths that should be protected"
+  },
+  "GHSA-cxrj-66c5-9fmh": {
+   "id": "GHSA-cxrj-66c5-9fmh",
+   "aliases": [
+    "CVE-2018-1258"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework when used in combination with any versions of Spring Security contains an authorization bypass"
+  },
+  "GHSA-f26x-pr96-vw86": {
+   "id": "GHSA-f26x-pr96-vw86",
+   "aliases": [
+    "CVE-2018-11040"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Moderate severity vulnerability that affects org.springframework:spring-core"
+  },
+  "GHSA-f866-m9mv-2xr3": {
+   "id": "GHSA-f866-m9mv-2xr3",
+   "aliases": [
+    "CVE-2011-2894"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Spring Framework and Spring Security vulnerable to Deserialization of Untrusted Data"
+  },
+  "GHSA-ffvq-7w96-97p7": {
+   "id": "GHSA-ffvq-7w96-97p7",
+   "aliases": [
+    "CVE-2018-15756"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Denial of Service in Spring Framework"
+  },
+  "GHSA-g8hw-794c-4j9g": {
+   "id": "GHSA-g8hw-794c-4j9g",
+   "aliases": [
+    "CVE-2018-1271"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Path Traversal in org.springframework:spring-core"
+  },
+  "GHSA-jmp9-x22r-554x": {
+   "id": "GHSA-jmp9-x22r-554x",
+   "aliases": [
+    "CVE-2025-41249"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework annotation detection mechanism may result in improper authorization"
+  },
+  "GHSA-pgf9-h69p-pcgf": {
+   "id": "GHSA-pgf9-h69p-pcgf",
+   "aliases": [
+    "CVE-2015-5211"
+   ],
+   "severity": "high",
+   "cvss_score": 8.6,
+   "cvss_version": "3.x",
+   "summary": "Files or Directories Accessible to External Parties in org.springframework:spring-core"
+  },
+  "GHSA-r4q3-7g4q-x89m": {
+   "id": "GHSA-r4q3-7g4q-x89m",
+   "aliases": [
+    "CVE-2024-22233"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework server Web DoS Vulnerability"
+  },
+  "GHSA-rcpf-vj53-7h2m": {
+   "id": "GHSA-rcpf-vj53-7h2m",
+   "aliases": [
+    "CVE-2018-1257"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Denial of Service in org.springframework:spring-core"
+  },
+  "GHSA-rfmp-97jj-h8m6": {
+   "id": "GHSA-rfmp-97jj-h8m6",
+   "aliases": [
+    "CVE-2021-22096"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.3,
+   "cvss_version": "3.x",
+   "summary": "Improper Output Neutralization for Logs in Spring Framework"
+  },
+  "GHSA-rhcg-rwhx-qj3j": {
+   "id": "GHSA-rhcg-rwhx-qj3j",
+   "aliases": [
+    "CVE-2014-3578"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Improper Limitation of a Pathname to a Restricted Directory in Spring Framework"
+  },
+  "GHSA-v596-fwhq-8x48": {
+   "id": "GHSA-v596-fwhq-8x48",
+   "aliases": [
+    "CVE-2018-1199"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Improper Input Validation in org.springframework.security:spring-security-core, org.springframework.security:spring-security-core , and org.springframework:spring-core"
+  },
+  "GHSA-wjjr-h4wh-w6vv": {
+   "id": "GHSA-wjjr-h4wh-w6vv",
+   "aliases": [
+    "CVE-2009-1190"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Spring Framework Inefficient Regular Expression Complexity"
+  },
+  "GHSA-wv88-pf73-x22p": {
+   "id": "GHSA-wv88-pf73-x22p",
+   "aliases": [
+    "CVE-2011-2730"
+   ],
+   "severity": "high",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Improper Neutralization of Directives in Dynamically Evaluated Code in Spring Framework"
+  },
+  "GHSA-27xw-p8v6-9jjr": {
+   "id": "GHSA-27xw-p8v6-9jjr",
+   "aliases": [
+    "CVE-2018-15801"
+   ],
+   "severity": "high",
+   "cvss_score": 7.4,
+   "cvss_version": "3.x",
+   "summary": "Spring Security vulnerable to Authorization Bypass"
+  },
+  "GHSA-cvc6-q2cp-2xhw": {
+   "id": "GHSA-cvc6-q2cp-2xhw",
+   "aliases": [
+    "CVE-2026-22748"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Security has Potential Security Misconfiguration when Using withIssuerLocation"
+  },
+  "GHSA-2rmj-mq67-h97g": {
+   "id": "GHSA-2rmj-mq67-h97g",
+   "aliases": [
+    "CVE-2024-38809"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework DoS via conditional HTTP request"
+  },
+  "GHSA-2wrp-6fg6-hmc5": {
+   "id": "GHSA-2wrp-6fg6-hmc5",
+   "aliases": [
+    "CVE-2024-22262"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework URL Parsing with Host Validation"
+  },
+  "GHSA-4wrc-f8pq-fpqp": {
+   "id": "GHSA-4wrc-f8pq-fpqp",
+   "aliases": [
+    "CVE-2016-1000027"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Pivotal Spring Framework contains unsafe Java deserialization methods"
+  },
+  "GHSA-6r3c-xf4w-jxjm": {
+   "id": "GHSA-6r3c-xf4w-jxjm",
+   "aliases": [
+    "CVE-2025-41234"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework vulnerable to a reflected file download (RFD)"
+  },
+  "GHSA-6v7w-535j-rq5m": {
+   "id": "GHSA-6v7w-535j-rq5m",
+   "aliases": [
+    "CVE-2015-3192"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.5,
+   "cvss_version": "3.x",
+   "summary": "Pivotal Spring Framework DoS Attack with XML Input"
+  },
+  "GHSA-7m2p-62gw-p8qq": {
+   "id": "GHSA-7m2p-62gw-p8qq",
+   "aliases": [
+    "CVE-2026-41854"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.2,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Server-Side Request Forgery via UriComponentsBuilder"
+  },
+  "GHSA-9gcm-f4x3-8jpw": {
+   "id": "GHSA-9gcm-f4x3-8jpw",
+   "aliases": [
+    "CVE-2018-11039"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Cross Site Tracing (XST)"
+  },
+  "GHSA-ccgv-vj62-xf9h": {
+   "id": "GHSA-ccgv-vj62-xf9h",
+   "aliases": [
+    "CVE-2024-22243"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Web vulnerable to Open Redirect or Server Side Request Forgery"
+  },
+  "GHSA-g6hf-f9cq-q7w7": {
+   "id": "GHSA-g6hf-f9cq-q7w7",
+   "aliases": [
+    "CVE-2013-6429"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Cross-Site Request Forgery in Spring Framework"
+  },
+  "GHSA-gfwj-fwqj-fp3v": {
+   "id": "GHSA-gfwj-fwqj-fp3v",
+   "aliases": [
+    "CVE-2021-22118"
+   ],
+   "severity": "high",
+   "cvss_score": 7.8,
+   "cvss_version": "3.x",
+   "summary": "Improper Privilege Management in Spring Framework"
+  },
+  "GHSA-hgjh-9rj2-g67j": {
+   "id": "GHSA-hgjh-9rj2-g67j",
+   "aliases": [
+    "CVE-2024-22259"
+   ],
+   "severity": "high",
+   "cvss_score": 8.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework URL Parsing with Host Validation Vulnerability"
+  },
+  "GHSA-xjrf-8x4f-43h4": {
+   "id": "GHSA-xjrf-8x4f-43h4",
+   "aliases": [
+    "CVE-2013-6430"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.4,
+   "cvss_version": "3.x",
+   "summary": "Improper Neutralization of Input During Web Page Generation in Spring Framework"
+  },
+  "GHSA-2m8h-fgr8-2q9w": {
+   "id": "GHSA-2m8h-fgr8-2q9w",
+   "aliases": [
+    "CVE-2016-9878"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Pivotal Spring Framework Paths provided to the ResourceServlet were not properly sanitized"
+  },
+  "GHSA-3chg-m5w7-qfv5": {
+   "id": "GHSA-3chg-m5w7-qfv5",
+   "aliases": [
+    "CVE-2026-41845"
+   ],
+   "severity": "high",
+   "cvss_score": 7.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Cross-site Scripting via JavaScriptUtils"
+  },
+  "GHSA-4773-3jfm-qmx3": {
+   "id": "GHSA-4773-3jfm-qmx3",
+   "aliases": [
+    "CVE-2026-22737"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Improper Path Limitation with Script View Templates"
+  },
+  "GHSA-6hcq-hmm3-jj3c": {
+   "id": "GHSA-6hcq-hmm3-jj3c",
+   "aliases": [
+    "CVE-2026-22735"
+   ],
+   "severity": "low",
+   "cvss_score": 2.6,
+   "cvss_version": "3.x",
+   "summary": "Spring MVC and WebFlux has Server Sent Event stream corruption"
+  },
+  "GHSA-6p4f-wcwh-5vvm": {
+   "id": "GHSA-6p4f-wcwh-5vvm",
+   "aliases": [
+    "CVE-2026-22745"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring MVC and WebFlux applications are vulnerable to Denial of Service attacks when resolving static resources"
+  },
+  "GHSA-72pg-x5f8-j25j": {
+   "id": "GHSA-72pg-x5f8-j25j",
+   "aliases": [
+    "CVE-2026-41843"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Path Traversal via Versioned Static Resources in Spring MVC and WebFlux"
+  },
+  "GHSA-7phw-cxx7-q9vq": {
+   "id": "GHSA-7phw-cxx7-q9vq",
+   "aliases": [
+    "CVE-2023-20860"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework is vulnerable to security bypass via mvcRequestMatcher pattern mismatch"
+  },
+  "GHSA-7pm4-g2qj-j85x": {
+   "id": "GHSA-7pm4-g2qj-j85x",
+   "aliases": [
+    "CVE-2020-5397"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "CSRF attack via CORS preflight requests with Spring MVC or Spring WebFlux"
+  },
+  "GHSA-8cmm-qj8g-fcp6": {
+   "id": "GHSA-8cmm-qj8g-fcp6",
+   "aliases": [
+    "CVE-2014-0054"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Cross-Site Request Forgery in Spring Framework"
+  },
+  "GHSA-8wx2-9q48-vm9r": {
+   "id": "GHSA-8wx2-9q48-vm9r",
+   "aliases": [
+    "CVE-2020-5398"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "RFD attack via Content-Disposition header sourced from request input by Spring MVC or Spring WebFlux Application"
+  },
+  "GHSA-957g-f97v-vppc": {
+   "id": "GHSA-957g-f97v-vppc",
+   "aliases": [
+    "CVE-2026-41846"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Cross-site Scripting via JSP Form Tags"
+  },
+  "GHSA-cjpg-rgq5-fr37": {
+   "id": "GHSA-cjpg-rgq5-fr37",
+   "aliases": [
+    "CVE-2026-41853"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Multipart Request Smuggling in Spring MVC and WebFlux"
+  },
+  "GHSA-cx7f-g6mp-7hqm": {
+   "id": "GHSA-cx7f-g6mp-7hqm",
+   "aliases": [
+    "CVE-2024-38816"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Path traversal vulnerability in functional web frameworks"
+  },
+  "GHSA-f93f-g33r-8pcp": {
+   "id": "GHSA-f93f-g33r-8pcp",
+   "aliases": [
+    "CVE-2014-0225"
+   ],
+   "severity": "high",
+   "cvss_score": 8.8,
+   "cvss_version": "3.x",
+   "summary": "Improper Restriction of XML External Entity Reference in Spring Framework"
+  },
+  "GHSA-ff7p-jqjm-v66h": {
+   "id": "GHSA-ff7p-jqjm-v66h",
+   "aliases": [
+    "CVE-2014-1904"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Improper Neutralization of Input During Web Page Generation in Spring Framework"
+  },
+  "GHSA-g5vr-rgqm-vf78": {
+   "id": "GHSA-g5vr-rgqm-vf78",
+   "aliases": [
+    "CVE-2024-38819"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Path Traversal vulnerability"
+  },
+  "GHSA-h3qp-gqrc-q736": {
+   "id": "GHSA-h3qp-gqrc-q736",
+   "aliases": [
+    "CVE-2026-41844"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.2,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Open Redirect in Spring MVC and WebFlux"
+  },
+  "GHSA-hhm4-hwq6-3c6w": {
+   "id": "GHSA-hhm4-hwq6-3c6w",
+   "aliases": [
+    "CVE-2014-3625"
+   ],
+   "severity": "medium",
+   "cvss_score": null,
+   "cvss_version": null,
+   "summary": "Improper Limitation of a Pathname to a Restricted Directory in Spring Framework"
+  },
+  "GHSA-mq64-j8f9-9gcj": {
+   "id": "GHSA-mq64-j8f9-9gcj",
+   "aliases": [
+    "CVE-2026-41841"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Information Disclosure via Static Resource Cache in Spring MVC and WebFlux"
+  },
+  "GHSA-r936-gwx5-v52f": {
+   "id": "GHSA-r936-gwx5-v52f",
+   "aliases": [
+    "CVE-2025-41242"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework MVC Applications Path Traversal Vulnerability"
+  },
+  "GHSA-v94h-hvhg-mf9h": {
+   "id": "GHSA-v94h-hvhg-mf9h",
+   "aliases": [
+    "CVE-2023-34053"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework vulnerable to denial of service"
+  },
+  "GHSA-w3c8-7r8f-9jp8": {
+   "id": "GHSA-w3c8-7r8f-9jp8",
+   "aliases": [
+    "CVE-2024-38828"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring MVC controller vulnerable to a DoS attack"
+  },
+  "GHSA-wg35-8jpf-2xv3": {
+   "id": "GHSA-wg35-8jpf-2xv3",
+   "aliases": [
+    "CVE-2026-22741"
+   ],
+   "severity": "none",
+   "cvss_score": 0.0,
+   "cvss_version": "3.x",
+   "summary": "Spring MVC and WebFlux applications are vulnerable to cache poisoning when resolving static resources."
+  },
+  "GHSA-x23c-287f-qqv5": {
+   "id": "GHSA-x23c-287f-qqv5",
+   "aliases": [
+    "CVE-2026-41842"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Denial of Service via Versioned Resources in Spring MVC and WebFlux"
+  }
+ },
+ "snapshot_date": "2026-06-09"
+}

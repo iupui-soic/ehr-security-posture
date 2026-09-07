@@ -112,3 +112,9 @@ clean:
 	rm -rf data/interim/* data/processed/* paper/figures/*
 	@touch data/interim/.gitkeep data/processed/.gitkeep paper/figures/.gitkeep
 	@echo "cleaned interim/processed/figures (raw data preserved)"
+
+# Temporal re-check: re-query every volatile source today against the pinned
+# snapshot and write then-vs-now numbers to data/recheck/<today>/ (paper: Threats,
+# "Temporal validity"). Needs NVD_API_KEY; the Scorecard part uses the public API.
+recheck: check-env
+	$(PY) scripts/temporal_recheck.py

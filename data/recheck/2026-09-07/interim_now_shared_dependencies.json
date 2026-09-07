@@ -1,0 +1,4240 @@
+[
+ {
+  "package": "actions/cache",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/actions/cache",
+  "systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 4,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 4,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "actions/checkout",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/actions/checkout",
+  "systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 4,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 4,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "actions/upload-artifact",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/actions/upload-artifact",
+  "systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 4,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 4,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "docker/login-action",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/docker/login-action",
+  "systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 4,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 4,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "docker/setup-buildx-action",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/docker/setup-buildx-action",
+  "systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 4,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 4,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "github/codeql-action/analyze",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/github/codeql-action",
+  "systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 4,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 4,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@swc/core",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/",
+  "systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "actions/download-artifact",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/actions/download-artifact",
+  "systems": [
+   "ehrbase",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "actions/setup-node",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/actions/setup-node",
+  "systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "docker/build-push-action",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/docker/build-push-action",
+  "systems": [
+   "ehrbase",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "package-json-from-dist",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/package-json-from-dist",
+  "systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "path-scurry",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/path-scurry",
+  "systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "toidentifier",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/toidentifier",
+  "systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "typescript",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/typescript",
+  "systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "undici-types",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/undici-types",
+  "systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 3,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 3,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@tootallnate/once",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40tootallnate/once",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "low",
+  "reachable_systems": [],
+  "n_reachable": 0,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "body-parser",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/body-parser",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "low",
+  "reachable_systems": [
+   "openemr"
+  ],
+  "n_reachable": 1,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "brace-expansion",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/brace-expansion",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [],
+  "n_reachable": 0,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "commons-io",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/commons-io/commons-io",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "commons-lang3",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.apache.commons/commons-lang3",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "medium",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "fast-uri",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/fast-uri",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [],
+  "n_reachable": 0,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ip-address",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/ip-address",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "none",
+  "reachable_systems": [],
+  "n_reachable": 0,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jackson-databind",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/com.fasterxml.jackson.core/jackson-databind",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "critical",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jackson-datatype-jsr310",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "medium",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jszip",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/jszip",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [
+   "medplum"
+  ],
+  "n_reachable": 1,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "postcss",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/postcss",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "postgresql",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.postgresql/postgresql",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "critical",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "qs",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/qs",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "medium",
+  "reachable_systems": [
+   "medplum"
+  ],
+  "n_reachable": 1,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-beans",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-beans",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "critical",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-context",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-context",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-core",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-core",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-web",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-web",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "critical",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-webmvc",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-webmvc",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "critical",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "tar",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/tar",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [
+   "medplum"
+  ],
+  "n_reachable": 1,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "uuid",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/uuid",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": true,
+  "max_severity": "high",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@colors/colors",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40colors/colors",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@dabh/diagnostics",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40dabh/diagnostics",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@isaacs/cliui",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40isaacs/cliui",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@isaacs/fs-minipass",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40isaacs/fs-minipass",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@pkgjs/parseargs",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40pkgjs/parseargs",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@so-ric/colorspace",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40so-ric/colorspace",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@types/node",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40types/node",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "@types/triple-beam",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/%40types/triple-beam",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "abort-controller",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/abort-controller",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "accepts",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/accepts",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "actions/create-github-app-token",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/actions/create-github-app-token",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "actions/setup-java",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/actions/setup-java",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "agent-base",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/agent-base",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ansi-regex",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/ansi-regex",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ansi-styles",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/ansi-styles",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "aspectjweaver",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.aspectj/aspectjweaver",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "async",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/async",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "balanced-match",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/balanced-match",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "base64-js",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/base64-js",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "buffer",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/buffer",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "bytes",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/bytes",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "caffeine",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/com.github.ben-manes.caffeine/caffeine",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "call-bind-apply-helpers",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/call-bind-apply-helpers",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "call-bound",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/call-bound",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "chart.js",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/chart.js",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "chownr",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/chownr",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "cjs-module-lexer",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/cjs-module-lexer",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "codecov/codecov-action",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/codecov/codecov-action",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "color",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/color",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "color-convert",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/color-convert",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "color-name",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/color-name",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "color-string",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/color-string",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "compressible",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/compressible",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "compression",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/compression",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "content-disposition",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/content-disposition",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "content-type",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/content-type",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "cookie",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/cookie",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "cookie-signature",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/cookie-signature",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "core-js",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/core-js",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "core-util-is",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/core-util-is",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "cross-env",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/cross-env",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "cross-spawn",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/cross-spawn",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "debug",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/debug",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "depd",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/depd",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "detect-libc",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/detect-libc",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "docker/setup-qemu-action",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/docker/setup-qemu-action",
+  "systems": [
+   "ehrbase",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "dotenv",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/dotenv",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "dunder-proto",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/dunder-proto",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "eastasianwidth",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/eastasianwidth",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ee-first",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/ee-first",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "emoji-regex",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/emoji-regex",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "enabled",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/enabled",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "encodeurl",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/encodeurl",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "encoding",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/encoding",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "end-of-stream",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/end-of-stream",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "err-code",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/err-code",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "es-define-property",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/es-define-property",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "es-errors",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/es-errors",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "es-object-atoms",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/es-object-atoms",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "escape-html",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/escape-html",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "eslint",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/eslint",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "eslint-plugin-import",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/eslint-plugin-import",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "etag",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/etag",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "event-target-shim",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/event-target-shim",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "express",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/express",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "extend",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/extend",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "fecha",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/fecha",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "finalhandler",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/finalhandler",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "fn.name",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/fn.name",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "foreground-child",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/foreground-child",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "forwarded",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/forwarded",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "fresh",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/fresh",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "function-bind",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/function-bind",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "get-intrinsic",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/get-intrinsic",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "get-proto",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/get-proto",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "glob",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/glob",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "gopd",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/gopd",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "graceful-fs",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/graceful-fs",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "hapi-fhir-structures-r4",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/ca.uhn.hapi.fhir/hapi-fhir-structures-r4",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "has-symbols",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/has-symbols",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "hasown",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/hasown",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "http-errors",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/http-errors",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "http-proxy-agent",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/http-proxy-agent",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "https-proxy-agent",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/https-proxy-agent",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "iconv-lite",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/iconv-lite",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "identity-obj-proxy",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/identity-obj-proxy",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ieee754",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/ieee754",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "immediate",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/immediate",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "inherits",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/inherits",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ipaddr.js",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/ipaddr.js",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "is-arguments",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/is-arguments",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "is-fullwidth-code-point",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/is-fullwidth-code-point",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "is-stream",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/is-stream",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "isarray",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/isarray",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "isexe",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/isexe",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jackson-annotations",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jackspeak",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/jackspeak",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jest",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/jest",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jest-environment-jsdom",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/jest-environment-jsdom",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "jsonfile",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/jsonfile",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "kuler",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/kuler",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "lie",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/lie",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "lodash",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/lodash",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "lodash.get",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/lodash.get",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "logform",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/logform",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "lru-cache",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/lru-cache",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "luxon",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/luxon",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "math-intrinsics",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/math-intrinsics",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "media-typer",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/media-typer",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "merge-descriptors",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/merge-descriptors",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "mime",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/mime",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "mime-db",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/mime-db",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "mime-types",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/mime-types",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "minimatch",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/minimatch",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "minipass",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/minipass",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "minizlib",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/minizlib",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "mockito-core",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.mockito/mockito-core",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "moment",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/moment",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ms",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/ms",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "nan",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/nan",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "negotiator",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/negotiator",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "node-abort-controller",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/node-abort-controller",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "object-inspect",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/object-inspect",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "on-finished",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/on-finished",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "on-headers",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/on-headers",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "once",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/once",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "one-time",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/one-time",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "ossf/scorecard-action",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/ossf/scorecard-action",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "p-try",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/p-try",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "pako",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/pako",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "parseurl",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/parseurl",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "path-key",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/path-key",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "path-to-regexp",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/path-to-regexp",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "peter-evans/create-pull-request",
+  "ecosystem": "github",
+  "purl_base": "pkg:github/peter-evans/create-pull-request",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "picomatch",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/picomatch",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "prettier",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/prettier",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "process-nextick-args",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/process-nextick-args",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "promise-retry",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/promise-retry",
+  "systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "openemr",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "proxy-addr",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/proxy-addr",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "pump",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/pump",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "punycode",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/punycode",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "range-parser",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/range-parser",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "raw-body",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/raw-body",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "react",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/react",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "react-dom",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/react-dom",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "readable-stream",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/readable-stream",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "remark-gfm",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/remark-gfm",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "retry",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/retry",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "safe-buffer",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/safe-buffer",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "safe-stable-stringify",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/safe-stable-stringify",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "safer-buffer",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/safer-buffer",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "sax",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/sax",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "semver",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/semver",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "send",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/send",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "serve-static",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/serve-static",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "set-blocking",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/set-blocking",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "setimmediate",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/setimmediate",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "setprototypeof",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/setprototypeof",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "shebang-command",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/shebang-command",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "shebang-regex",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/shebang-regex",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "side-channel",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/side-channel",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "side-channel-list",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/side-channel-list",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "side-channel-map",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/side-channel-map",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "side-channel-weakmap",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/side-channel-weakmap",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "signal-exit",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/signal-exit",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "smart-buffer",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/smart-buffer",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "socks",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/socks",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "socks-proxy-agent",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/socks-proxy-agent",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-context-support",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-context-support",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-jdbc",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-jdbc",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-test",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-test",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "spring-tx",
+  "ecosystem": "maven",
+  "purl_base": "pkg:maven/org.springframework/spring-tx",
+  "systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "ehrbase",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "stack-trace",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/stack-trace",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "statuses",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/statuses",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "string-width",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/string-width",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "string_decoder",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/string_decoder",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "strip-ansi",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/strip-ansi",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "tar-fs",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/tar-fs",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "tar-stream",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/tar-stream",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "text-hex",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/text-hex",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "tr46",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/tr46",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "triple-beam",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/triple-beam",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "turbo",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/turbo",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "type-is",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/type-is",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "unpipe",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/unpipe",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "util-deprecate",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/util-deprecate",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "vary",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/vary",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "vitest",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/vitest",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "webidl-conversions",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/webidl-conversions",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "whatwg-url",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/whatwg-url",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "which",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/which",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "winston",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/winston",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "winston-transport",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/winston-transport",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "wrap-ansi",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/wrap-ansi",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "wrappy",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/wrappy",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "xmlbuilder",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/xmlbuilder",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "xmldoc",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/xmldoc",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "yallist",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/yallist",
+  "systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openemr"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ },
+ {
+  "package": "zod",
+  "ecosystem": "npm",
+  "purl_base": "pkg:npm/zod",
+  "systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_systems": 2,
+  "is_vulnerable": false,
+  "max_severity": "none",
+  "reachable_systems": [
+   "medplum",
+   "openmrs"
+  ],
+  "n_reachable": 2,
+  "snapshot_date": "2026-06-09"
+ }
+]

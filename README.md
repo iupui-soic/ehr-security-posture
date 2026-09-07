@@ -42,6 +42,7 @@ statistics at N=5.
 make setup        # install pinned deps; verify scorecard/syft
 make all          # acquire -> transform -> dataset -> analyze -> figures
 make test         # schema + unit tests
+make recheck      # re-query NVD/KEV/EPSS/OSV/Scorecard today vs. the snapshot -> data/recheck/<date>/
 ```
 
 Outputs: `data/processed/ehr_security_dataset.parquet` (schema in `schema/dataset_schema.json`)

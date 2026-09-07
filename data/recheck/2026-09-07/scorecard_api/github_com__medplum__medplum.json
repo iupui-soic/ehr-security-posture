@@ -1,0 +1,294 @@
+{
+ "date": "2026-09-07T18:53:07Z",
+ "repo": {
+  "name": "github.com/medplum/medplum",
+  "commit": "627079f81f7b26b1a9ca5da91b044e6562b181d0"
+ },
+ "scorecard": {
+  "version": "v5.3.0",
+  "commit": "c22063e786c11f9dd714d777a687ff7c4599b600"
+ },
+ "score": 8.4,
+ "checks": [
+  {
+   "name": "Dependency-Update-Tool",
+   "score": 10,
+   "reason": "update tool detected",
+   "details": [
+    "Info: detected update tool: RenovateBot: .github/renovate.json:1"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#dependency-update-tool",
+    "short": "Determines if the project uses a dependency update tool."
+   }
+  },
+  {
+   "name": "Code-Review",
+   "score": 10,
+   "reason": "all changesets reviewed",
+   "details": null,
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#code-review",
+    "short": "Determines if the project requires human code review before pull requests (aka merge requests) are merged."
+   }
+  },
+  {
+   "name": "Security-Policy",
+   "score": 10,
+   "reason": "security policy file detected",
+   "details": [
+    "Info: security policy file detected: SECURITY.md:1",
+    "Info: Found linked content: SECURITY.md:1",
+    "Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1",
+    "Info: Found text in security policy: SECURITY.md:1"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#security-policy",
+    "short": "Determines if the project has published a security policy."
+   }
+  },
+  {
+   "name": "Maintained",
+   "score": 10,
+   "reason": "30 commit(s) and 11 issue activity found in the last 90 days -- score normalized to 10",
+   "details": null,
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#maintained",
+    "short": "Determines if the project is \"actively maintained\"."
+   }
+  },
+  {
+   "name": "Dangerous-Workflow",
+   "score": 10,
+   "reason": "no dangerous workflow patterns detected",
+   "details": null,
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#dangerous-workflow",
+    "short": "Determines if the project's GitHub Action workflows avoid dangerous patterns."
+   }
+  },
+  {
+   "name": "Packaging",
+   "score": -1,
+   "reason": "packaging workflow not detected",
+   "details": [
+    "Warn: no GitHub/GitLab publishing workflow detected."
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#packaging",
+    "short": "Determines if the project is published as a package that others can easily download, install, easily update, and uninstall."
+   }
+  },
+  {
+   "name": "Token-Permissions",
+   "score": 0,
+   "reason": "detected GitHub workflow tokens with excessive permissions",
+   "details": [
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/autofix-ci.yml:19",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/build-agent.yml:408",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/build-agent.yml:34",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/build-agent.yml:232",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/build-agent.yml:320",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/build-deb.yml:26",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/build-helm-charts.yml:22",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/chromatic.yml:14",
+    "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/claude.yml:25",
+    "Info: jobLevel 'actions' permission set to 'read': .github/workflows/codeql-analysis.yml:35",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/codeql-analysis.yml:36",
+    "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/publish.yml:26",
+    "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/publish.yml:164",
+    "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/publish.yml:394",
+    "Warn: jobLevel 'contents' permission set to 'write': .github/workflows/publish.yml:495",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/vouch-check-pr-backlog.yml:19",
+    "Info: jobLevel 'pull-requests' permission set to 'read': .github/workflows/vouch-check-pr-backlog.yml:20",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/vouch-check-pr-backlog.yml:115",
+    "Info: jobLevel 'actions' permission set to 'read': .github/workflows/vouch-check-pr-backlog.yml:129",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/vouch-check-pr-shared.yml:34",
+    "Info: jobLevel 'contents' permission set to 'read': .github/workflows/vouch-check-pr.yml:12",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/add-issue-to-project.yml:12",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/assign-pull-request.yml:8",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/autofix-ci.yml:12",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/build-agent.yml:22",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/build-deb.yml:14",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/build-helm-charts.yml:14",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/build.yml:15",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/chromatic.yml:6",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/claude.yml:14",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/codeql-analysis.yml:28",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/deploy.yml:13",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/labeler.yml:6",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/madge.yml:13",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/prepare-release.yml:15",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/publish-meta.yml:13",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/publish.yml:12",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/renovate.yml:25",
+    "Info: topLevel permissions set to 'read-all': .github/workflows/scorecard.yml:20",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/staging.yml:10",
+    "Info: topLevel 'contents' permission set to 'read': .github/workflows/upgrade-dependencies.yml:20",
+    "Warn: no topLevel permission defined: .github/workflows/vouch-check-pr-backlog.yml:1",
+    "Warn: no topLevel permission defined: .github/workflows/vouch-check-pr-shared.yml:1",
+    "Warn: no topLevel permission defined: .github/workflows/vouch-check-pr.yml:1",
+    "Warn: no topLevel permission defined: .github/workflows/vouch-sync-codeowners.yml:1"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#token-permissions",
+    "short": "Determines if the project's workflows follow the principle of least privilege."
+   }
+  },
+  {
+   "name": "License",
+   "score": 10,
+   "reason": "license file detected",
+   "details": [
+    "Info: project has a license file: LICENSE.txt:0",
+    "Info: FSF or OSI recognized license: Apache License 2.0: LICENSE.txt:0"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#license",
+    "short": "Determines if the project has defined a license."
+   }
+  },
+  {
+   "name": "Binary-Artifacts",
+   "score": 10,
+   "reason": "no binaries found in the repo",
+   "details": null,
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#binary-artifacts",
+    "short": "Determines if the project has generated executable (binary) artifacts in the source repository."
+   }
+  },
+  {
+   "name": "CII-Best-Practices",
+   "score": 10,
+   "reason": "badge detected: Gold",
+   "details": null,
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#cii-best-practices",
+    "short": "Determines if the project has an OpenSSF (formerly CII) Best Practices Badge."
+   }
+  },
+  {
+   "name": "Fuzzing",
+   "score": 10,
+   "reason": "project is fuzzed",
+   "details": [
+    "Info: TypeScriptPropertyBasedTesting integration found: packages/core/src/fhirpath/fuzz.test.ts:3",
+    "Info: TypeScriptPropertyBasedTesting integration found: packages/core/src/fhirpath/fuzz.test.ts:3"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#fuzzing",
+    "short": "Determines if the project uses fuzzing."
+   }
+  },
+  {
+   "name": "Pinned-Dependencies",
+   "score": 8,
+   "reason": "dependency not pinned by hash detected -- score normalized to 8",
+   "details": [
+    "Warn: containerImage not pinned by hash: Dockerfile:24",
+    "Warn: containerImage not pinned by hash: Dockerfile:32",
+    "Warn: containerImage not pinned by hash: packages/agent/Dockerfile:1: pin your Docker image by updating debian:bullseye-slim to debian:bullseye-slim@sha256:e5b6442dd2e9684cf5e87d8338b5968f3b348636fc0be6d7850a381e3731a2bd",
+    "Warn: containerImage not pinned by hash: packages/app/Dockerfile:1: pin your Docker image by updating nginxinc/nginx-unprivileged:alpine to nginxinc/nginx-unprivileged:alpine@sha256:2ddec616f1cb58bcac057aa388f28cb81e35137641ef4226d321714499329bd1",
+    "Warn: npmCommand not pinned by hash: scripts/deploy-bot-layer.sh:33",
+    "Warn: npmCommand not pinned by hash: scripts/reinstall.sh:26",
+    "Warn: npmCommand not pinned by hash: .github/workflows/madge.yml:54",
+    "Warn: npmCommand not pinned by hash: .github/workflows/prepare-release.yml:41",
+    "Warn: npmCommand not pinned by hash: .github/workflows/publish.yml:101",
+    "Warn: npmCommand not pinned by hash: .github/workflows/upgrade-dependencies.yml:44",
+    "Info:  98 out of  98 GitHub-owned GitHubAction dependencies pinned",
+    "Info:  37 out of  37 third-party GitHubAction dependencies pinned",
+    "Info:   0 out of   4 containerImage dependencies pinned",
+    "Info:  22 out of  28 npmCommand dependencies pinned"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#pinned-dependencies",
+    "short": "Determines if the project has declared and pinned the dependencies of its build process."
+   }
+  },
+  {
+   "name": "SAST",
+   "score": 10,
+   "reason": "SAST tool is run on all commits",
+   "details": [
+    "Info: SAST configuration detected: CodeQL",
+    "Info: all commits (30) are checked with a SAST tool"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#sast",
+    "short": "Determines if the project uses static code analysis."
+   }
+  },
+  {
+   "name": "Vulnerabilities",
+   "score": 3,
+   "reason": "7 existing vulnerabilities detected",
+   "details": [
+    "Warn: Project is vulnerable to: GHSA-m44r-7c5h-m6mj",
+    "Warn: Project is vulnerable to: GHSA-5p2g-fcmc-qvqq",
+    "Warn: Project is vulnerable to: GHSA-w3rx-r6r6-pgpr",
+    "Warn: Project is vulnerable to: GHSA-4mjr-xmp4-gh2g",
+    "Warn: Project is vulnerable to: GHSA-x5fp-wj9c-mxmx",
+    "Warn: Project is vulnerable to: GHSA-5c6j-r48x-rmvq",
+    "Warn: Project is vulnerable to: GHSA-qj8w-gfj5-8c6v"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#vulnerabilities",
+    "short": "Determines if the project has open, known unfixed vulnerabilities."
+   }
+  },
+  {
+   "name": "Signed-Releases",
+   "score": 8,
+   "reason": "5 out of the last 5 releases have a total of 5 signed artifacts.",
+   "details": [
+    "Info: signed release artifact: medplum-agent-5.1.37-linux-arm64.asc: https://github.com/medplum/medplum/releases/tag/v5.1.37",
+    "Info: signed release artifact: medplum-agent-5.1.36-linux-arm64.asc: https://github.com/medplum/medplum/releases/tag/v5.1.36",
+    "Info: signed release artifact: medplum-agent-5.1.35-linux-arm64.asc: https://github.com/medplum/medplum/releases/tag/v5.1.35",
+    "Info: signed release artifact: medplum-agent-5.1.34-linux-arm64.asc: https://github.com/medplum/medplum/releases/tag/v5.1.34",
+    "Info: signed release artifact: medplum-agent-5.1.33-linux-arm64.asc: https://github.com/medplum/medplum/releases/tag/v5.1.33",
+    "Warn: release artifact v5.1.37 does not have provenance: https://api.github.com/repos/medplum/medplum/releases/383017945",
+    "Warn: release artifact v5.1.36 does not have provenance: https://api.github.com/repos/medplum/medplum/releases/378595670",
+    "Warn: release artifact v5.1.35 does not have provenance: https://api.github.com/repos/medplum/medplum/releases/378120526",
+    "Warn: release artifact v5.1.34 does not have provenance: https://api.github.com/repos/medplum/medplum/releases/377984063",
+    "Warn: release artifact v5.1.33 does not have provenance: https://api.github.com/repos/medplum/medplum/releases/377528992"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#signed-releases",
+    "short": "Determines if the project cryptographically signs release artifacts."
+   }
+  },
+  {
+   "name": "Branch-Protection",
+   "score": -1,
+   "reason": "internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md",
+   "details": null,
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#branch-protection",
+    "short": "Determines if the default and release branches are protected with GitHub's branch protection settings."
+   }
+  },
+  {
+   "name": "CI-Tests",
+   "score": 10,
+   "reason": "30 out of 30 merged PRs checked by a CI test -- score normalized to 10",
+   "details": null,
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#ci-tests",
+    "short": "Determines if the project runs tests before pull requests are merged."
+   }
+  },
+  {
+   "name": "Contributors",
+   "score": 10,
+   "reason": "project has 7 contributing companies or organizations",
+   "details": [
+    "Info: found contributions from: medplum, numenta, osbytes, seenhealth, self, vinta software studio, vintasoftware"
+   ],
+   "documentation": {
+    "url": "https://github.com/ossf/scorecard/blob/c22063e786c11f9dd714d777a687ff7c4599b600/docs/checks.md#contributors",
+    "short": "Determines if the project has a set of contributors from multiple organizations (e.g., companies)."
+   }
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "system_id": "ehrbase",
+ "cpe_hints": [
+  "cpe:2.3:a:ehrbase:ehrbase"
+ ],
+ "queries": [
+  {
+   "method": "cpe",
+   "query": "cpe:2.3:a:ehrbase:ehrbase",
+   "count": 0
+  },
+  {
+   "method": "keyword",
+   "query": "ehrbase",
+   "count": 0
+  }
+ ],
+ "vulnerabilities": [],
+ "match_meta": {},
+ "n_total": 0,
+ "n_high": 0,
+ "n_low": 0,
+ "snapshot_date": "2026-06-09"
+}

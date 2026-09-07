@@ -1,0 +1,1470 @@
+{
+ "system_id": "openemr",
+ "n_packages": 877,
+ "n_vulnerable": 40,
+ "vuln_map": {
+  "pkg:npm/%40xmldom/xmldom@0.9.10": {
+   "purl": "pkg:npm/%40xmldom/xmldom@0.9.10",
+   "name": "@xmldom/xmldom",
+   "version": "0.9.10",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-6gmq-8vp8-gcm6"
+   ]
+  },
+  "pkg:npm/body-parser@1.20.4": {
+   "purl": "pkg:npm/body-parser@1.20.4",
+   "name": "body-parser",
+   "version": "1.20.4",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-v422-hmwv-36x6"
+   ]
+  },
+  "pkg:npm/body-parser@1.20.5": {
+   "purl": "pkg:npm/body-parser@1.20.5",
+   "name": "body-parser",
+   "version": "1.20.5",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-v422-hmwv-36x6"
+   ]
+  },
+  "pkg:npm/brace-expansion@2.0.3": {
+   "purl": "pkg:npm/brace-expansion@2.0.3",
+   "name": "brace-expansion",
+   "version": "2.0.3",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-3jxr-9vmj-r5cp",
+    "GHSA-mh99-v99m-4gvg",
+    "GHSA-rgw5-rvv9-x895"
+   ]
+  },
+  "pkg:maven/commons-io/commons-io@2.7": {
+   "purl": "pkg:maven/commons-io/commons-io@2.7",
+   "name": "commons-io",
+   "version": "2.7",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-78wr-2p64-hpwj"
+   ]
+  },
+  "pkg:composer/dompdf/dompdf@v3.1.5": {
+   "purl": "pkg:composer/dompdf/dompdf@v3.1.5",
+   "name": "dompdf/dompdf",
+   "version": "v3.1.5",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-7x2p-4jvh-6384",
+    "GHSA-8hg6-c449-896m",
+    "GHSA-cx96-42px-69fm",
+    "GHSA-f5gf-2cj8-52g2",
+    "GHSA-j8qw-6jw8-r297",
+    "GHSA-wvh6-f5jh-8gw4"
+   ]
+  },
+  "pkg:npm/dompurify@3.4.8": {
+   "purl": "pkg:npm/dompurify@3.4.8",
+   "name": "dompurify",
+   "version": "3.4.8",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-55q2-fjhq-7xh7",
+    "GHSA-c2j3-45gr-mqc4",
+    "GHSA-cmwh-pvxp-8882",
+    "GHSA-vxr8-fq34-vvx9"
+   ]
+  },
+  "pkg:npm/fflate@0.8.2": {
+   "purl": "pkg:npm/fflate@0.8.2",
+   "name": "fflate",
+   "version": "0.8.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-px8p-9vwx-vf98"
+   ]
+  },
+  "pkg:composer/guzzlehttp/guzzle@7.11.1": {
+   "purl": "pkg:composer/guzzlehttp/guzzle@7.11.1",
+   "name": "guzzlehttp/guzzle",
+   "version": "7.11.1",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-94pj-82f3-465w",
+    "GHSA-cwxw-98qj-8qjx",
+    "GHSA-f283-ghqc-fg79",
+    "GHSA-f7vp-7xgx-4w4r",
+    "GHSA-g446-98w2-8p5w",
+    "GHSA-h95v-h523-3mw8",
+    "GHSA-v5mv-p594-2x33",
+    "GHSA-wm3w-8rrp-j577",
+    "GHSA-wpwq-4j6v-78m3"
+   ]
+  },
+  "pkg:composer/guzzlehttp/guzzle@7.9.2": {
+   "purl": "pkg:composer/guzzlehttp/guzzle@7.9.2",
+   "name": "guzzlehttp/guzzle",
+   "version": "7.9.2",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-94pj-82f3-465w",
+    "GHSA-cwxw-98qj-8qjx",
+    "GHSA-f283-ghqc-fg79",
+    "GHSA-f7vp-7xgx-4w4r",
+    "GHSA-g446-98w2-8p5w",
+    "GHSA-h95v-h523-3mw8",
+    "GHSA-v5mv-p594-2x33",
+    "GHSA-wm3w-8rrp-j577",
+    "GHSA-wpwq-4j6v-78m3"
+   ]
+  },
+  "pkg:composer/guzzlehttp/psr7@2.11.0": {
+   "purl": "pkg:composer/guzzlehttp/psr7@2.11.0",
+   "name": "guzzlehttp/psr7",
+   "version": "2.11.0",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-c2w2-prh8-qm98",
+    "GHSA-vm85-hxw5-5432"
+   ]
+  },
+  "pkg:composer/guzzlehttp/psr7@2.7.0": {
+   "purl": "pkg:composer/guzzlehttp/psr7@2.7.0",
+   "name": "guzzlehttp/psr7",
+   "version": "2.7.0",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-34xg-wgjx-8xph",
+    "GHSA-c2w2-prh8-qm98",
+    "GHSA-hq7v-mx3g-29hw",
+    "GHSA-vm85-hxw5-5432"
+   ]
+  },
+  "pkg:npm/immutable@4.3.8": {
+   "purl": "pkg:npm/immutable@4.3.8",
+   "name": "immutable",
+   "version": "4.3.8",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-v56q-mh7h-f735",
+    "GHSA-xvcm-6775-5m9r"
+   ]
+  },
+  "pkg:npm/ip-address@10.2.0": {
+   "purl": "pkg:npm/ip-address@10.2.0",
+   "name": "ip-address",
+   "version": "10.2.0",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-22jq-vg5j-6vgg",
+    "GHSA-4xrf-jv44-h6hh",
+    "GHSA-mwp4-54f8-5fhr"
+   ]
+  },
+  "pkg:maven/org.json/json@20230227": {
+   "purl": "pkg:maven/org.json/json@20230227",
+   "name": "json",
+   "version": "20230227",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-4jq9-2xhw-jpx7"
+   ]
+  },
+  "pkg:npm/jszip@3.2.2": {
+   "purl": "pkg:npm/jszip@3.2.2",
+   "name": "jszip",
+   "version": "3.2.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-36fh-84j7-cv5h",
+    "GHSA-jg8v-48h5-wgxg"
+   ]
+  },
+  "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1": {
+   "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1",
+   "name": "log4j-api",
+   "version": "2.17.1",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-qv9r-c865-cp47"
+   ]
+  },
+  "pkg:maven/ch.qos.logback/logback-classic@1.2.10": {
+   "purl": "pkg:maven/ch.qos.logback/logback-classic@1.2.10",
+   "name": "logback-classic",
+   "version": "1.2.10",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-vmq6-5m68-f53m"
+   ]
+  },
+  "pkg:maven/ch.qos.logback/logback-core@1.2.10": {
+   "purl": "pkg:maven/ch.qos.logback/logback-core@1.2.10",
+   "name": "logback-core",
+   "version": "1.2.10",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-25qh-j22f-pwp8",
+    "GHSA-6v67-2wr5-gvf4",
+    "GHSA-jhq6-gfmj-v8fx",
+    "GHSA-p47f-322f-whfh",
+    "GHSA-pr98-23f8-jwxv",
+    "GHSA-qqpg-mvqg-649v",
+    "GHSA-vmq6-5m68-f53m"
+   ]
+  },
+  "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.4.1": {
+   "purl": "pkg:maven/org.mariadb.jdbc/mariadb-java-client@3.4.1",
+   "name": "mariadb-java-client",
+   "version": "3.4.1",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-g9jj-cgmh-9f38",
+    "GHSA-qxvw-fvwx-5cp7",
+    "GHSA-xvr9-35cr-46v9"
+   ]
+  },
+  "pkg:npm/mongoose@7.8.9": {
+   "purl": "pkg:npm/mongoose@7.8.9",
+   "name": "mongoose",
+   "version": "7.8.9",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-664h-wqgq-64gw"
+   ]
+  },
+  "pkg:npm/morgan@1.10.1": {
+   "purl": "pkg:npm/morgan@1.10.1",
+   "name": "morgan",
+   "version": "1.10.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-4vj7-5mj6-jm8m"
+   ]
+  },
+  "pkg:maven/com.mysql/mysql-connector-j@8.1.0": {
+   "purl": "pkg:maven/com.mysql/mysql-connector-j@8.1.0",
+   "name": "mysql-connector-j",
+   "version": "8.1.0",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-m6vm-37g8-gqvh"
+   ]
+  },
+  "pkg:composer/phpoffice/phpspreadsheet@5.8.0": {
+   "purl": "pkg:composer/phpoffice/phpspreadsheet@5.8.0",
+   "name": "phpoffice/phpspreadsheet",
+   "version": "5.8.0",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-2mrg-gjxq-2gvr",
+    "GHSA-6hq5-7373-42rg",
+    "GHSA-xh5m-36r6-47m3"
+   ]
+  },
+  "pkg:composer/phpseclib/phpseclib@3.0.52": {
+   "purl": "pkg:composer/phpseclib/phpseclib@3.0.52",
+   "name": "phpseclib/phpseclib",
+   "version": "3.0.52",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-m557-wrgg-6rp4"
+   ]
+  },
+  "pkg:npm/qs@6.14.2": {
+   "purl": "pkg:npm/qs@6.14.2",
+   "name": "qs",
+   "version": "6.14.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-4mjr-xmp4-gh2g",
+    "GHSA-q8mj-m7cp-5q26",
+    "GHSA-x5fp-wj9c-mxmx"
+   ]
+  },
+  "pkg:npm/qs@6.15.1": {
+   "purl": "pkg:npm/qs@6.15.1",
+   "name": "qs",
+   "version": "6.15.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-4mjr-xmp4-gh2g",
+    "GHSA-q8mj-m7cp-5q26",
+    "GHSA-x5fp-wj9c-mxmx"
+   ]
+  },
+  "pkg:npm/qs@6.15.2": {
+   "purl": "pkg:npm/qs@6.15.2",
+   "name": "qs",
+   "version": "6.15.2",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-4mjr-xmp4-gh2g",
+    "GHSA-x5fp-wj9c-mxmx"
+   ]
+  },
+  "pkg:composer/smarty/smarty@v4.5.6": {
+   "purl": "pkg:composer/smarty/smarty@v4.5.6",
+   "name": "smarty/smarty",
+   "version": "v4.5.6",
+   "ecosystem": "Packagist",
+   "purl_type": "composer",
+   "vuln_ids": [
+    "GHSA-cq55-c7wv-pxmq",
+    "GHSA-f6wf-28g6-769x"
+   ]
+  },
+  "pkg:maven/org.yaml/snakeyaml@1.25": {
+   "purl": "pkg:maven/org.yaml/snakeyaml@1.25",
+   "name": "snakeyaml",
+   "version": "1.25",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-3mc7-4q67-w48m",
+    "GHSA-98wm-3w3q-mw94",
+    "GHSA-9w3m-gqgf-c4p9",
+    "GHSA-c4r9-r8fh-9vj2",
+    "GHSA-hhhw-99gj-p3c3",
+    "GHSA-mjmj-j48q-9wg2",
+    "GHSA-rvwf-54qp-4r6v",
+    "GHSA-w37g-rhq8-7m4j"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-beans@5.2.10.RELEASE": {
+   "purl": "pkg:maven/org.springframework/spring-beans@5.2.10.RELEASE",
+   "name": "spring-beans",
+   "version": "5.2.10.RELEASE",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-36p3-wjmg-h94x",
+    "GHSA-hh26-6xwr-ggv7"
+   ]
+  },
+  "pkg:maven/org.springframework.boot/spring-boot@2.2.11.RELEASE": {
+   "purl": "pkg:maven/org.springframework.boot/spring-boot@2.2.11.RELEASE",
+   "name": "spring-boot",
+   "version": "2.2.11.RELEASE",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-rc42-6c7j-7h5r",
+    "GHSA-wwpq-f5c3-7hvx"
+   ]
+  },
+  "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@2.2.11.RELEASE": {
+   "purl": "pkg:maven/org.springframework.boot/spring-boot-autoconfigure@2.2.11.RELEASE",
+   "name": "spring-boot-autoconfigure",
+   "version": "2.2.11.RELEASE",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-xf96-w227-r7c4"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-context@5.2.10.RELEASE": {
+   "purl": "pkg:maven/org.springframework/spring-context@5.2.10.RELEASE",
+   "name": "spring-context",
+   "version": "5.2.10.RELEASE",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-4gc7-5j7h-4qph",
+    "GHSA-4wp7-92pw-q264",
+    "GHSA-g5mm-vmx4-3rg7"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-core@5.2.10.RELEASE": {
+   "purl": "pkg:maven/org.springframework/spring-core@5.2.10.RELEASE",
+   "name": "spring-core",
+   "version": "5.2.10.RELEASE",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-659m-px2c-25wj",
+    "GHSA-6gf2-pvqw-37ph",
+    "GHSA-rfmp-97jj-h8m6"
+   ]
+  },
+  "pkg:maven/org.springframework/spring-expression@5.2.10.RELEASE": {
+   "purl": "pkg:maven/org.springframework/spring-expression@5.2.10.RELEASE",
+   "name": "spring-expression",
+   "version": "5.2.10.RELEASE",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-558x-2xjg-6232",
+    "GHSA-564r-hj7v-mcr5",
+    "GHSA-775g-4xr8-78h8",
+    "GHSA-9cmq-m9j5-mvww",
+    "GHSA-9f52-rjqv-25qv",
+    "GHSA-r5w3-xv2f-j59q",
+    "GHSA-wxpp-56q6-5pcg",
+    "GHSA-wxqc-pxw9-g2p8"
+   ]
+  },
+  "pkg:npm/tar@7.5.11": {
+   "purl": "pkg:npm/tar@7.5.11",
+   "name": "tar",
+   "version": "7.5.11",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-23hp-3jrh-7fpw",
+    "GHSA-8x88-c5mf-7j5w",
+    "GHSA-gvwx-54wh-qm9j",
+    "GHSA-r292-9mhp-454m",
+    "GHSA-vmf3-w455-68vh",
+    "GHSA-w8wr-v893-vjvp"
+   ]
+  },
+  "pkg:npm/validate.js@0.13.1": {
+   "purl": "pkg:npm/validate.js@0.13.1",
+   "name": "validate.js",
+   "version": "0.13.1",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-rv73-9c8w-jp4c"
+   ]
+  },
+  "pkg:maven/xalan/xalan@2.7.2": {
+   "purl": "pkg:maven/xalan/xalan@2.7.2",
+   "name": "xalan",
+   "version": "2.7.2",
+   "ecosystem": "Maven",
+   "purl_type": "maven",
+   "vuln_ids": [
+    "GHSA-9339-86wc-4qgf"
+   ]
+  },
+  "pkg:npm/postcss@8.5.15": {
+   "purl": "pkg:npm/postcss@8.5.15",
+   "name": "postcss",
+   "version": "8.5.15",
+   "ecosystem": "npm",
+   "purl_type": "npm",
+   "vuln_ids": [
+    "GHSA-fxqj-rqcc-2cmp",
+    "GHSA-r28c-9q8g-f849"
+   ]
+  }
+ },
+ "vuln_details": {
+  "GHSA-6gmq-8vp8-gcm6": {
+   "id": "GHSA-6gmq-8vp8-gcm6",
+   "aliases": [
+    "CVE-2026-83610"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "xmldom: XML fragment injection via invalid EntityReference.nodeName during requireWellFormed serialization"
+  },
+  "GHSA-v422-hmwv-36x6": {
+   "id": "GHSA-v422-hmwv-36x6",
+   "aliases": [
+    "CVE-2026-12590"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement"
+  },
+  "GHSA-3jxr-9vmj-r5cp": {
+   "id": "GHSA-3jxr-9vmj-r5cp",
+   "aliases": [
+    "CVE-2026-13149"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups"
+  },
+  "GHSA-mh99-v99m-4gvg": {
+   "id": "GHSA-mh99-v99m-4gvg",
+   "aliases": [
+    "CVE-2026-14257"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash"
+  },
+  "GHSA-rgw5-rvv9-x895": {
+   "id": "GHSA-rgw5-rvv9-x895",
+   "aliases": [
+    "CVE-2026-69152"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation"
+  },
+  "GHSA-78wr-2p64-hpwj": {
+   "id": "GHSA-78wr-2p64-hpwj",
+   "aliases": [
+    "CVE-2024-47554"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Apache Commons IO: Possible denial of service attack on untrusted input to XmlStreamReader"
+  },
+  "GHSA-7x2p-4jvh-6384": {
+   "id": "GHSA-7x2p-4jvh-6384",
+   "aliases": [
+    "CVE-2026-55555"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Dompdf: File existence oracle via font-face stylesheet declaration"
+  },
+  "GHSA-8hg6-c449-896m": {
+   "id": "GHSA-8hg6-c449-896m",
+   "aliases": [
+    "CVE-2026-59941"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Dompdf: Uncontrolled resource consumption based on declared BMP dimensions"
+  },
+  "GHSA-cx96-42px-69fm": {
+   "id": "GHSA-cx96-42px-69fm",
+   "aliases": [
+    "CVE-2026-56722"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Dompdf: Local file read due to improper file path validation in SVG images encoded as data-URI"
+  },
+  "GHSA-f5gf-2cj8-52g2": {
+   "id": "GHSA-f5gf-2cj8-52g2",
+   "aliases": [
+    "CVE-2026-59942"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Dompdf: Denial of Service (DoS) via Resource Exhaustion using Oversized Image Bitmaps"
+  },
+  "GHSA-j8qw-6jw8-r297": {
+   "id": "GHSA-j8qw-6jw8-r297",
+   "aliases": [
+    "CVE-2026-59943"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Dompdf: Embedded SVG images can leak existence of files and directories within the filesystem"
+  },
+  "GHSA-wvh6-f5jh-8gw4": {
+   "id": "GHSA-wvh6-f5jh-8gw4",
+   "aliases": [
+    "CVE-2026-55554"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Dompdf: Chroot Validation Bypass"
+  },
+  "GHSA-55q2-fjhq-7xh7": {
+   "id": "GHSA-55q2-fjhq-7xh7",
+   "aliases": [
+    "CVE-2026-75838"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "DOMPurify: IN_PLACE hook removal leaves a detached subtree executable, causing XSS"
+  },
+  "GHSA-c2j3-45gr-mqc4": {
+   "id": "GHSA-c2j3-45gr-mqc4",
+   "aliases": [
+    "CVE-2026-66010"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "DOMPurify: `CUSTOM_ELEMENT_HANDLING` bypasses `afterSanitizeElements` for allowed custom elements."
+  },
+  "GHSA-cmwh-pvxp-8882": {
+   "id": "GHSA-cmwh-pvxp-8882",
+   "aliases": [
+    "CVE-2026-65898"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "DOMPurify: Permanent `ALLOWED_ATTR` pollution via `setConfig()` bypassing the hook clone-guard (incomplete fix of the 3.4.7 hook-pollution patch)"
+  },
+  "GHSA-vxr8-fq34-vvx9": {
+   "id": "GHSA-vxr8-fq34-vvx9",
+   "aliases": [
+    "CVE-2026-65899"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "DOMPurify: Trusted Types policy survives `clearConfig()` and can poison later `RETURN_TRUSTED_TYPE` output"
+  },
+  "GHSA-px8p-9vwx-vf98": {
+   "id": "GHSA-px8p-9vwx-vf98",
+   "aliases": [
+    "CVE-2026-45820"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "fflate unzipSync can enter an infinite loop when parsing malformed ZIP64 archives"
+  },
+  "GHSA-94pj-82f3-465w": {
+   "id": "GHSA-94pj-82f3-465w",
+   "aliases": [
+    "CVE-2026-67339"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Guzzle: Proxy-Authorization headers can be sent to origin servers"
+  },
+  "GHSA-cwxw-98qj-8qjx": {
+   "id": "GHSA-cwxw-98qj-8qjx",
+   "aliases": [
+    "CVE-2026-55767"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.8,
+   "cvss_version": "3.x",
+   "summary": "guzzlehttp/guzzle: Dot-Only Cookie Domains Match All Hosts"
+  },
+  "GHSA-f283-ghqc-fg79": {
+   "id": "GHSA-f283-ghqc-fg79",
+   "aliases": [
+    "CVE-2026-67353"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Guzzle: Unbounded response cookies risk denial of service"
+  },
+  "GHSA-f7vp-7xgx-4w4r": {
+   "id": "GHSA-f7vp-7xgx-4w4r",
+   "aliases": [
+    "CVE-2026-69245"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Guzzle: Noncanonical cookie domain keeps subdomain scope"
+  },
+  "GHSA-g446-98w2-8p5w": {
+   "id": "GHSA-g446-98w2-8p5w",
+   "aliases": [
+    "CVE-2026-59883"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.7,
+   "cvss_version": "3.x",
+   "summary": "Guzzle: Cookie Disclosure and Injection via IP-Address Domains"
+  },
+  "GHSA-h95v-h523-3mw8": {
+   "id": "GHSA-h95v-h523-3mw8",
+   "aliases": [
+    "CVE-2026-67354"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Guzzle: URI fragments disclosed in redirect Referer headers"
+  },
+  "GHSA-v5mv-p594-2x33": {
+   "id": "GHSA-v5mv-p594-2x33",
+   "aliases": [
+    "CVE-2026-69246"
+   ],
+   "severity": "high",
+   "cvss_score": 7.2,
+   "cvss_version": "3.x",
+   "summary": "Guzzle: Noncanonical host can bypass host-based checks"
+  },
+  "GHSA-wm3w-8rrp-j577": {
+   "id": "GHSA-wm3w-8rrp-j577",
+   "aliases": [
+    "CVE-2026-67355"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "Guzzle: Host-only cookie scope is not preserved"
+  },
+  "GHSA-wpwq-4j6v-78m3": {
+   "id": "GHSA-wpwq-4j6v-78m3",
+   "aliases": [
+    "CVE-2026-55568"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "guzzlehttp/guzzle: Silent HTTPS-Proxy Downgrade to Cleartext"
+  },
+  "GHSA-c2w2-prh8-qm98": {
+   "id": "GHSA-c2w2-prh8-qm98",
+   "aliases": [
+    "CVE-2026-59882"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.2,
+   "cvss_version": "3.x",
+   "summary": "guzzlehttp/psr7: Host Confusion via Weak URI Host Validation"
+  },
+  "GHSA-vm85-hxw5-5432": {
+   "id": "GHSA-vm85-hxw5-5432",
+   "aliases": [
+    "CVE-2026-55766"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.8,
+   "cvss_version": "3.x",
+   "summary": "guzzlehttp/psr7: CRLF Injection in HTTP Start-Line Serialization"
+  },
+  "GHSA-34xg-wgjx-8xph": {
+   "id": "GHSA-34xg-wgjx-8xph",
+   "aliases": [
+    "CVE-2026-48998"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "guzzlehttp/psr7 has Host Confusion via Authority Reinterpretation"
+  },
+  "GHSA-hq7v-mx3g-29hw": {
+   "id": "GHSA-hq7v-mx3g-29hw",
+   "aliases": [
+    "CVE-2026-49214"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "guzzlehttp/psr7 has CRLF Injection via URI Host Component"
+  },
+  "GHSA-v56q-mh7h-f735": {
+   "id": "GHSA-v56q-mh7h-f735",
+   "aliases": [
+    "CVE-2026-59879"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Immutable.js `List` 32-bit trie overflow \u2192 unrecoverable DoS"
+  },
+  "GHSA-xvcm-6775-5m9r": {
+   "id": "GHSA-xvcm-6775-5m9r",
+   "aliases": [
+    "CVE-2026-59880"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Immutable: Hash-collision algorithmic complexity denial of service in Immutable.Map/Set"
+  },
+  "GHSA-22jq-vg5j-6vgg": {
+   "id": "GHSA-22jq-vg5j-6vgg",
+   "aliases": [
+    "CVE-2026-54272"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "ip-address: misclassification of IPv4-mapped/NAT64 IPv6 addresses can bypass SSRF and trust-boundary checks"
+  },
+  "GHSA-4xrf-jv44-h6hh": {
+   "id": "GHSA-4xrf-jv44-h6hh",
+   "aliases": [
+    "CVE-2026-69198"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "ip-address: a CIDR suffix on the parsed address suppresses special-use classification and can bypass SSRF and trust-boundary checks"
+  },
+  "GHSA-mwp4-54f8-5fhr": {
+   "id": "GHSA-mwp4-54f8-5fhr",
+   "aliases": [
+    "CVE-2026-69192"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "ip-address: Address4 decodes leading-zero octets as decimal while resolvers decode them as octal, allowing SSRF and trust-boundary bypass"
+  },
+  "GHSA-4jq9-2xhw-jpx7": {
+   "id": "GHSA-4jq9-2xhw-jpx7",
+   "aliases": [
+    "CVE-2023-5072"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Java: DoS Vulnerability in JSON-JAVA"
+  },
+  "GHSA-36fh-84j7-cv5h": {
+   "id": "GHSA-36fh-84j7-cv5h",
+   "aliases": [
+    "CVE-2022-48285"
+   ],
+   "severity": "high",
+   "cvss_score": 7.3,
+   "cvss_version": "3.x",
+   "summary": "JSZip contains Path Traversal via loadAsync"
+  },
+  "GHSA-jg8v-48h5-wgxg": {
+   "id": "GHSA-jg8v-48h5-wgxg",
+   "aliases": [
+    "CVE-2021-23413"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "jszip Vulnerable to Prototype Pollution"
+  },
+  "GHSA-qv9r-c865-cp47": {
+   "id": "GHSA-qv9r-c865-cp47",
+   "aliases": [
+    "CVE-2026-49844"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Apache Log4j API: Improper encoding of non-finite floating-point values during MapMessage JSON serialization"
+  },
+  "GHSA-vmq6-5m68-f53m": {
+   "id": "GHSA-vmq6-5m68-f53m",
+   "aliases": [
+    "CVE-2023-6378"
+   ],
+   "severity": "high",
+   "cvss_score": 7.1,
+   "cvss_version": "3.x",
+   "summary": "logback serialization vulnerability"
+  },
+  "GHSA-25qh-j22f-pwp8": {
+   "id": "GHSA-25qh-j22f-pwp8",
+   "aliases": [
+    "CVE-2025-11226"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "QOS.CH logback-core is vulnerable to Arbitrary Code Execution through file processing"
+  },
+  "GHSA-6v67-2wr5-gvf4": {
+   "id": "GHSA-6v67-2wr5-gvf4",
+   "aliases": [
+    "CVE-2024-12801"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "QOS.CH logback-core Server-Side Request Forgery vulnerability"
+  },
+  "GHSA-jhq6-gfmj-v8fx": {
+   "id": "GHSA-jhq6-gfmj-v8fx",
+   "aliases": [
+    "CVE-2026-10532"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Logback vulnerable to Object Injection through HardenedObjectInputStream modules"
+  },
+  "GHSA-p47f-322f-whfh": {
+   "id": "GHSA-p47f-322f-whfh",
+   "aliases": [
+    "CVE-2026-9828"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "QOS.CH Sarl logback logback-core has a deserialization of untrusted data vulnerability"
+  },
+  "GHSA-pr98-23f8-jwxv": {
+   "id": "GHSA-pr98-23f8-jwxv",
+   "aliases": [
+    "CVE-2024-12798"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "QOS.CH logback-core Expression Language Injection vulnerability"
+  },
+  "GHSA-qqpg-mvqg-649v": {
+   "id": "GHSA-qqpg-mvqg-649v",
+   "aliases": [
+    "CVE-2026-1225"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Logback allows an attacker to instantiate classes already present on the class path"
+  },
+  "GHSA-g9jj-cgmh-9f38": {
+   "id": "GHSA-g9jj-cgmh-9f38",
+   "aliases": [
+    "CVE-2026-55856"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "MariaDB has cleartext password disclosure to a MITM on the initial-handshake"
+  },
+  "GHSA-qxvw-fvwx-5cp7": {
+   "id": "GHSA-qxvw-fvwx-5cp7",
+   "aliases": [
+    "CVE-2026-55857"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "org.mariadb.jdbc:mariadb-java-client has Cleartext Transmission of Sensitive Information and Insufficiently Protected Credentials"
+  },
+  "GHSA-xvr9-35cr-46v9": {
+   "id": "GHSA-xvr9-35cr-46v9",
+   "aliases": [
+    "CVE-2026-55858"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.9,
+   "cvss_version": "3.x",
+   "summary": "org.mariadb.jdbc:mariadb-java-client has Inappropriate Encoding for Output Context"
+  },
+  "GHSA-664h-wqgq-64gw": {
+   "id": "GHSA-664h-wqgq-64gw",
+   "aliases": [
+    "BIT-mongoose-2026-73562",
+    "CVE-2026-73562"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Mongoose: Prototype pollution in mongoose update casting via __proto__-prefixed dotted path (Schema._getSchema/path getter)"
+  },
+  "GHSA-4vj7-5mj6-jm8m": {
+   "id": "GHSA-4vj7-5mj6-jm8m",
+   "aliases": [
+    "CVE-2026-5078"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "morgan vulnerable to Log Forging via unneutralized control characters in :remote-user"
+  },
+  "GHSA-m6vm-37g8-gqvh": {
+   "id": "GHSA-m6vm-37g8-gqvh",
+   "aliases": [
+    "CVE-2023-22102"
+   ],
+   "severity": "high",
+   "cvss_score": 8.3,
+   "cvss_version": "3.x",
+   "summary": "MySQL Connectors takeover vulnerability"
+  },
+  "GHSA-2mrg-gjxq-2gvr": {
+   "id": "GHSA-2mrg-gjxq-2gvr",
+   "aliases": [
+    "CVE-2026-59932"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "PHPSpreadsheet: Gnumeric reader unbounded gzip expansion causes memory exhaustion"
+  },
+  "GHSA-6hq5-7373-42rg": {
+   "id": "GHSA-6hq5-7373-42rg",
+   "aliases": [
+    "CVE-2026-59931"
+   ],
+   "severity": "high",
+   "cvss_score": 7.7,
+   "cvss_version": "3.x",
+   "summary": "PHPSpreadsheet: SSRF bypass via HTTP redirect in WEBSERVICE() domain whitelist"
+  },
+  "GHSA-xh5m-36r6-47m3": {
+   "id": "GHSA-xh5m-36r6-47m3",
+   "aliases": [
+    "CVE-2026-59933"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "PHPSpreadsheet: XLS/OLE sector-chain self-loop causes memory exhaustion"
+  },
+  "GHSA-m557-wrgg-6rp4": {
+   "id": "GHSA-m557-wrgg-6rp4",
+   "aliases": [
+    "CVE-2026-55599"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.8,
+   "cvss_version": "3.x",
+   "summary": "phpseclib: X.509 certificate validation sends attacker-controlled outbound requests (server-side request forgery) via Authority Information Access"
+  },
+  "GHSA-4mjr-xmp4-gh2g": {
+   "id": "GHSA-4mjr-xmp4-gh2g",
+   "aliases": [
+    "CVE-2026-82417"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "qs: Denial of Service via Attacker Controlled isBuffer"
+  },
+  "GHSA-q8mj-m7cp-5q26": {
+   "id": "GHSA-q8mj-m7cp-5q26",
+   "aliases": [
+    "CVE-2026-8723"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set"
+  },
+  "GHSA-x5fp-wj9c-mxmx": {
+   "id": "GHSA-x5fp-wj9c-mxmx",
+   "aliases": [
+    "CVE-2026-82562"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "qs array-limit bypass via bracket-key comma parsing"
+  },
+  "GHSA-cq55-c7wv-pxmq": {
+   "id": "GHSA-cq55-c7wv-pxmq",
+   "aliases": [
+    "CVE-2026-62993"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Smarty: SSRF via redirect bypass of trusted_uri using {fetch}"
+  },
+  "GHSA-f6wf-28g6-769x": {
+   "id": "GHSA-f6wf-28g6-769x",
+   "aliases": [
+    "CVE-2026-62992"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "Smarty: Symlink path traversal out of trusted directories"
+  },
+  "GHSA-3mc7-4q67-w48m": {
+   "id": "GHSA-3mc7-4q67-w48m",
+   "aliases": [
+    "CVE-2022-25857"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Uncontrolled Resource Consumption in snakeyaml"
+  },
+  "GHSA-98wm-3w3q-mw94": {
+   "id": "GHSA-98wm-3w3q-mw94",
+   "aliases": [
+    "CVE-2022-38751"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write"
+  },
+  "GHSA-9w3m-gqgf-c4p9": {
+   "id": "GHSA-9w3m-gqgf-c4p9",
+   "aliases": [
+    "CVE-2022-38752"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "snakeYAML before 1.32 vulnerable to Denial of Service due to Out-of-bounds Write"
+  },
+  "GHSA-c4r9-r8fh-9vj2": {
+   "id": "GHSA-c4r9-r8fh-9vj2",
+   "aliases": [
+    "CVE-2022-38749"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write"
+  },
+  "GHSA-hhhw-99gj-p3c3": {
+   "id": "GHSA-hhhw-99gj-p3c3",
+   "aliases": [
+    "CVE-2022-38750"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.5,
+   "cvss_version": "3.x",
+   "summary": "snakeYAML before 1.31 vulnerable to Denial of Service due to Out-of-bounds Write"
+  },
+  "GHSA-mjmj-j48q-9wg2": {
+   "id": "GHSA-mjmj-j48q-9wg2",
+   "aliases": [
+    "CVE-2022-1471"
+   ],
+   "severity": "high",
+   "cvss_score": 8.3,
+   "cvss_version": "3.x",
+   "summary": "SnakeYaml Constructor Deserialization Remote Code Execution"
+  },
+  "GHSA-rvwf-54qp-4r6v": {
+   "id": "GHSA-rvwf-54qp-4r6v",
+   "aliases": [
+    "CVE-2017-18640"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "SnakeYAML Entity Expansion during load operation"
+  },
+  "GHSA-w37g-rhq8-7m4j": {
+   "id": "GHSA-w37g-rhq8-7m4j",
+   "aliases": [
+    "CVE-2022-41854"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Snakeyaml vulnerable to Stack overflow leading to denial of service"
+  },
+  "GHSA-36p3-wjmg-h94x": {
+   "id": "GHSA-36p3-wjmg-h94x",
+   "aliases": [
+    "CVE-2022-22965"
+   ],
+   "severity": "critical",
+   "cvss_score": 9.8,
+   "cvss_version": "3.x",
+   "summary": "Remote Code Execution in Spring Framework"
+  },
+  "GHSA-hh26-6xwr-ggv7": {
+   "id": "GHSA-hh26-6xwr-ggv7",
+   "aliases": [
+    "CVE-2022-22970"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Denial of service in Spring Framework"
+  },
+  "GHSA-rc42-6c7j-7h5r": {
+   "id": "GHSA-rc42-6c7j-7h5r",
+   "aliases": [
+    "CVE-2025-22235"
+   ],
+   "severity": "high",
+   "cvss_score": 7.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot EndpointRequest.to() creates wrong matcher if actuator endpoint is not exposed"
+  },
+  "GHSA-wwpq-f5c3-7hvx": {
+   "id": "GHSA-wwpq-f5c3-7hvx",
+   "aliases": [
+    "CVE-2026-40973"
+   ],
+   "severity": "high",
+   "cvss_score": 7.0,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot accepts predictable temp directory without ownership verification"
+  },
+  "GHSA-xf96-w227-r7c4": {
+   "id": "GHSA-xf96-w227-r7c4",
+   "aliases": [
+    "CVE-2023-20883"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Boot Welcome Page Denial of Service"
+  },
+  "GHSA-4gc7-5j7h-4qph": {
+   "id": "GHSA-4gc7-5j7h-4qph",
+   "aliases": [
+    "CVE-2024-38820"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework DataBinder Case Sensitive Match Exception"
+  },
+  "GHSA-4wp7-92pw-q264": {
+   "id": "GHSA-4wp7-92pw-q264",
+   "aliases": [
+    "CVE-2025-22233"
+   ],
+   "severity": "low",
+   "cvss_score": 3.1,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework DataBinder Case Sensitive Match Exception"
+  },
+  "GHSA-g5mm-vmx4-3rg7": {
+   "id": "GHSA-g5mm-vmx4-3rg7",
+   "aliases": [
+    "CVE-2022-22968"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Improper handling of case sensitivity in Spring Framework"
+  },
+  "GHSA-659m-px2c-25wj": {
+   "id": "GHSA-659m-px2c-25wj",
+   "aliases": [
+    "CVE-2026-41848"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Denial of Service via AntPathMatcher"
+  },
+  "GHSA-6gf2-pvqw-37ph": {
+   "id": "GHSA-6gf2-pvqw-37ph",
+   "aliases": [
+    "CVE-2021-22060"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.3,
+   "cvss_version": "3.x",
+   "summary": "Log entry injection in Spring Framework"
+  },
+  "GHSA-rfmp-97jj-h8m6": {
+   "id": "GHSA-rfmp-97jj-h8m6",
+   "aliases": [
+    "CVE-2021-22096"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.3,
+   "cvss_version": "3.x",
+   "summary": "Improper Output Neutralization for Logs in Spring Framework"
+  },
+  "GHSA-558x-2xjg-6232": {
+   "id": "GHSA-558x-2xjg-6232",
+   "aliases": [
+    "CVE-2022-22950"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Allocation of Resources Without Limits or Throttling in Spring Framework"
+  },
+  "GHSA-564r-hj7v-mcr5": {
+   "id": "GHSA-564r-hj7v-mcr5",
+   "aliases": [
+    "CVE-2023-20861"
+   ],
+   "severity": "medium",
+   "cvss_score": 6.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework vulnerable to denial of service via specially crafted SpEL expression"
+  },
+  "GHSA-775g-4xr8-78h8": {
+   "id": "GHSA-775g-4xr8-78h8",
+   "aliases": [
+    "CVE-2026-41849"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Denial of Service via Integer Overflow in SpEL Expressions"
+  },
+  "GHSA-9cmq-m9j5-mvww": {
+   "id": "GHSA-9cmq-m9j5-mvww",
+   "aliases": [
+    "CVE-2024-38808"
+   ],
+   "severity": "medium",
+   "cvss_score": 4.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework vulnerable to Denial of Service"
+  },
+  "GHSA-9f52-rjqv-25qv": {
+   "id": "GHSA-9f52-rjqv-25qv",
+   "aliases": [
+    "CVE-2026-41852"
+   ],
+   "severity": "low",
+   "cvss_score": 3.7,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Arbitrary Method Invocation in SpEL Expressions"
+  },
+  "GHSA-r5w3-xv2f-j59q": {
+   "id": "GHSA-r5w3-xv2f-j59q",
+   "aliases": [
+    "CVE-2026-41850"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Algorithmic Denial of Service via SpEL Expressions"
+  },
+  "GHSA-wxpp-56q6-5pcg": {
+   "id": "GHSA-wxpp-56q6-5pcg",
+   "aliases": [
+    "CVE-2026-41851"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework Denial of Service via Unbounded Cache in SpEL"
+  },
+  "GHSA-wxqc-pxw9-g2p8": {
+   "id": "GHSA-wxqc-pxw9-g2p8",
+   "aliases": [
+    "CVE-2023-20863"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Spring Framework vulnerable to denial of service"
+  },
+  "GHSA-23hp-3jrh-7fpw": {
+   "id": "GHSA-23hp-3jrh-7fpw",
+   "aliases": [
+    "CVE-2026-59873"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Decompression/parse DoS via unlimited input"
+  },
+  "GHSA-8x88-c5mf-7j5w": {
+   "id": "GHSA-8x88-c5mf-7j5w",
+   "aliases": [
+    "CVE-2026-59874"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Negative tar entry size causes infinite loop in archive replace"
+  },
+  "GHSA-gvwx-54wh-qm9j": {
+   "id": "GHSA-gvwx-54wh-qm9j",
+   "aliases": [
+    "CVE-2026-59875"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records"
+  },
+  "GHSA-r292-9mhp-454m": {
+   "id": "GHSA-r292-9mhp-454m",
+   "aliases": [
+    "CVE-2026-73566"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection"
+  },
+  "GHSA-vmf3-w455-68vh": {
+   "id": "GHSA-vmf3-w455-68vh",
+   "aliases": [
+    "CVE-2026-53655"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)"
+  },
+  "GHSA-w8wr-v893-vjvp": {
+   "id": "GHSA-w8wr-v893-vjvp",
+   "aliases": [
+    "CVE-2026-59871"
+   ],
+   "severity": "medium",
+   "cvss_score": 5.3,
+   "cvss_version": "3.x",
+   "summary": "node-tar: Process crash via PAX numeric path type confusion"
+  },
+  "GHSA-rv73-9c8w-jp4c": {
+   "id": "GHSA-rv73-9c8w-jp4c",
+   "aliases": [
+    "CVE-2020-26308"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "validate.js Regular Expression Denial of Service vulnerability"
+  },
+  "GHSA-9339-86wc-4qgf": {
+   "id": "GHSA-9339-86wc-4qgf",
+   "aliases": [
+    "BIT-java-2022-34169",
+    "BIT-java-min-2022-34169",
+    "BIT-jre-2022-34169",
+    "CVE-2022-34169"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "Apache Xalan Java XSLT library integer truncation issue when processing malicious XSLT stylesheets"
+  },
+  "GHSA-fxqj-rqcc-2cmp": {
+   "id": "GHSA-fxqj-rqcc-2cmp",
+   "aliases": [
+    "CVE-2026-69153"
+   ],
+   "severity": null,
+   "cvss_score": null,
+   "cvss_version": "4.0",
+   "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q \u2014 attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset"
+  },
+  "GHSA-r28c-9q8g-f849": {
+   "id": "GHSA-r28c-9q8g-f849",
+   "aliases": [
+    "CVE-2026-73646"
+   ],
+   "severity": "high",
+   "cvss_score": 7.5,
+   "cvss_version": "3.x",
+   "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure"
+  }
+ },
+ "snapshot_date": "2026-06-09"
+}

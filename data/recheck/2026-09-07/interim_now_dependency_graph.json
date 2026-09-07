@@ -1,0 +1,5042 @@
+{
+ "directed": false,
+ "multigraph": false,
+ "graph": {},
+ "nodes": [
+  {
+   "kind": "system",
+   "system_type": "clinical_application",
+   "label": "OpenMRS",
+   "id": "sys:openmrs"
+  },
+  {
+   "kind": "system",
+   "system_type": "clinical_application",
+   "label": "OpenEMR",
+   "id": "sys:openemr"
+  },
+  {
+   "kind": "system",
+   "system_type": "clinical_application",
+   "label": "GNU Health",
+   "id": "sys:gnuhealth"
+  },
+  {
+   "kind": "system",
+   "system_type": "clinical_data_platform",
+   "label": "EHRbase",
+   "id": "sys:ehrbase"
+  },
+  {
+   "kind": "system",
+   "system_type": "clinical_data_platform",
+   "label": "Medplum",
+   "id": "sys:medplum"
+  },
+  {
+   "kind": "dependency",
+   "label": "actions/cache",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 4,
+   "reachable_systems": [
+    "ehrbase",
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/actions/cache"
+  },
+  {
+   "kind": "dependency",
+   "label": "actions/checkout",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 4,
+   "reachable_systems": [
+    "ehrbase",
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/actions/checkout"
+  },
+  {
+   "kind": "dependency",
+   "label": "actions/setup-java",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/actions/setup-java"
+  },
+  {
+   "kind": "dependency",
+   "label": "actions/upload-artifact",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 4,
+   "reachable_systems": [
+    "ehrbase",
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/actions/upload-artifact"
+  },
+  {
+   "kind": "dependency",
+   "label": "aspectjweaver",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.aspectj/aspectjweaver"
+  },
+  {
+   "kind": "dependency",
+   "label": "codecov/codecov-action",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/codecov/codecov-action"
+  },
+  {
+   "kind": "dependency",
+   "label": "commons-io",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/commons-io/commons-io"
+  },
+  {
+   "kind": "dependency",
+   "label": "commons-lang3",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "medium",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.apache.commons/commons-lang3"
+  },
+  {
+   "kind": "dependency",
+   "label": "github/codeql-action/analyze",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 4,
+   "reachable_systems": [
+    "ehrbase",
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/github/codeql-action"
+  },
+  {
+   "kind": "dependency",
+   "label": "jackson-annotations",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/com.fasterxml.jackson.core/jackson-annotations"
+  },
+  {
+   "kind": "dependency",
+   "label": "jackson-databind",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "critical",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+  },
+  {
+   "kind": "dependency",
+   "label": "jackson-datatype-jsr310",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "medium",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310"
+  },
+  {
+   "kind": "dependency",
+   "label": "mockito-core",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.mockito/mockito-core"
+  },
+  {
+   "kind": "dependency",
+   "label": "ossf/scorecard-action",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/ossf/scorecard-action"
+  },
+  {
+   "kind": "dependency",
+   "label": "peter-evans/create-pull-request",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/peter-evans/create-pull-request"
+  },
+  {
+   "kind": "dependency",
+   "label": "postgresql",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "critical",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.postgresql/postgresql"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-beans",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "critical",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-beans"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-context",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-context"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-context-support",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-context-support"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-core",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-core"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-jdbc",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-jdbc"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-test",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-test"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-tx",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-tx"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-web",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "critical",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-web"
+  },
+  {
+   "kind": "dependency",
+   "label": "spring-webmvc",
+   "ecosystem": "maven",
+   "vulnerable": true,
+   "max_severity": "critical",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/org.springframework/spring-webmvc"
+  },
+  {
+   "kind": "dependency",
+   "label": "actions/download-artifact",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "ehrbase",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/actions/download-artifact"
+  },
+  {
+   "kind": "dependency",
+   "label": "docker/build-push-action",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "ehrbase",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/docker/build-push-action"
+  },
+  {
+   "kind": "dependency",
+   "label": "docker/login-action",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 4,
+   "reachable_systems": [
+    "ehrbase",
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/docker/login-action"
+  },
+  {
+   "kind": "dependency",
+   "label": "docker/setup-buildx-action",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 4,
+   "reachable_systems": [
+    "ehrbase",
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/docker/setup-buildx-action"
+  },
+  {
+   "kind": "dependency",
+   "label": "@tootallnate/once",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "low",
+   "n_systems": 2,
+   "reachable_systems": [],
+   "id": "dep:pkg:npm/%40tootallnate/once"
+  },
+  {
+   "kind": "dependency",
+   "label": "abort-controller",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/abort-controller"
+  },
+  {
+   "kind": "dependency",
+   "label": "actions/create-github-app-token",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/actions/create-github-app-token"
+  },
+  {
+   "kind": "dependency",
+   "label": "actions/setup-node",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:github/actions/setup-node"
+  },
+  {
+   "kind": "dependency",
+   "label": "cjs-module-lexer",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/cjs-module-lexer"
+  },
+  {
+   "kind": "dependency",
+   "label": "core-js",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/core-js"
+  },
+  {
+   "kind": "dependency",
+   "label": "encoding",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/encoding"
+  },
+  {
+   "kind": "dependency",
+   "label": "err-code",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/err-code"
+  },
+  {
+   "kind": "dependency",
+   "label": "event-target-shim",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/event-target-shim"
+  },
+  {
+   "kind": "dependency",
+   "label": "fast-uri",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [],
+   "id": "dep:pkg:npm/fast-uri"
+  },
+  {
+   "kind": "dependency",
+   "label": "is-arguments",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/is-arguments"
+  },
+  {
+   "kind": "dependency",
+   "label": "lodash.get",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/lodash.get"
+  },
+  {
+   "kind": "dependency",
+   "label": "node-abort-controller",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/node-abort-controller"
+  },
+  {
+   "kind": "dependency",
+   "label": "p-try",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/p-try"
+  },
+  {
+   "kind": "dependency",
+   "label": "package-json-from-dist",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/package-json-from-dist"
+  },
+  {
+   "kind": "dependency",
+   "label": "path-scurry",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/path-scurry"
+  },
+  {
+   "kind": "dependency",
+   "label": "promise-retry",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/promise-retry"
+  },
+  {
+   "kind": "dependency",
+   "label": "set-blocking",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/set-blocking"
+  },
+  {
+   "kind": "dependency",
+   "label": "toidentifier",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/toidentifier"
+  },
+  {
+   "kind": "dependency",
+   "label": "undici-types",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/undici-types"
+  },
+  {
+   "kind": "dependency",
+   "label": "zod",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/zod"
+  },
+  {
+   "kind": "dependency",
+   "label": "@swc/core",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/"
+  },
+  {
+   "kind": "dependency",
+   "label": "cross-env",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/cross-env"
+  },
+  {
+   "kind": "dependency",
+   "label": "dotenv",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/dotenv"
+  },
+  {
+   "kind": "dependency",
+   "label": "eslint",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/eslint"
+  },
+  {
+   "kind": "dependency",
+   "label": "eslint-plugin-import",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/eslint-plugin-import"
+  },
+  {
+   "kind": "dependency",
+   "label": "identity-obj-proxy",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/identity-obj-proxy"
+  },
+  {
+   "kind": "dependency",
+   "label": "prettier",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/prettier"
+  },
+  {
+   "kind": "dependency",
+   "label": "turbo",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/turbo"
+  },
+  {
+   "kind": "dependency",
+   "label": "typescript",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 3,
+   "reachable_systems": [
+    "medplum",
+    "openemr",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/typescript"
+  },
+  {
+   "kind": "dependency",
+   "label": "react",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/react"
+  },
+  {
+   "kind": "dependency",
+   "label": "react-dom",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/react-dom"
+  },
+  {
+   "kind": "dependency",
+   "label": "vitest",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openmrs"
+   ],
+   "id": "dep:pkg:npm/vitest"
+  },
+  {
+   "kind": "dependency",
+   "label": "caffeine",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/com.github.ben-manes.caffeine/caffeine"
+  },
+  {
+   "kind": "dependency",
+   "label": "hapi-fhir-structures-r4",
+   "ecosystem": "maven",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openmrs"
+   ],
+   "id": "dep:pkg:maven/ca.uhn.hapi.fhir/hapi-fhir-structures-r4"
+  },
+  {
+   "kind": "dependency",
+   "label": "@colors/colors",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40colors/colors"
+  },
+  {
+   "kind": "dependency",
+   "label": "@dabh/diagnostics",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40dabh/diagnostics"
+  },
+  {
+   "kind": "dependency",
+   "label": "@isaacs/cliui",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40isaacs/cliui"
+  },
+  {
+   "kind": "dependency",
+   "label": "@isaacs/fs-minipass",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40isaacs/fs-minipass"
+  },
+  {
+   "kind": "dependency",
+   "label": "@pkgjs/parseargs",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40pkgjs/parseargs"
+  },
+  {
+   "kind": "dependency",
+   "label": "@so-ric/colorspace",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40so-ric/colorspace"
+  },
+  {
+   "kind": "dependency",
+   "label": "@types/node",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40types/node"
+  },
+  {
+   "kind": "dependency",
+   "label": "@types/triple-beam",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/%40types/triple-beam"
+  },
+  {
+   "kind": "dependency",
+   "label": "accepts",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/accepts"
+  },
+  {
+   "kind": "dependency",
+   "label": "agent-base",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/agent-base"
+  },
+  {
+   "kind": "dependency",
+   "label": "ansi-regex",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/ansi-regex"
+  },
+  {
+   "kind": "dependency",
+   "label": "ansi-styles",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/ansi-styles"
+  },
+  {
+   "kind": "dependency",
+   "label": "async",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/async"
+  },
+  {
+   "kind": "dependency",
+   "label": "balanced-match",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/balanced-match"
+  },
+  {
+   "kind": "dependency",
+   "label": "base64-js",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/base64-js"
+  },
+  {
+   "kind": "dependency",
+   "label": "body-parser",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "low",
+   "n_systems": 2,
+   "reachable_systems": [
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/body-parser"
+  },
+  {
+   "kind": "dependency",
+   "label": "brace-expansion",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [],
+   "id": "dep:pkg:npm/brace-expansion"
+  },
+  {
+   "kind": "dependency",
+   "label": "buffer",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/buffer"
+  },
+  {
+   "kind": "dependency",
+   "label": "bytes",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/bytes"
+  },
+  {
+   "kind": "dependency",
+   "label": "call-bind-apply-helpers",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/call-bind-apply-helpers"
+  },
+  {
+   "kind": "dependency",
+   "label": "call-bound",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/call-bound"
+  },
+  {
+   "kind": "dependency",
+   "label": "chart.js",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/chart.js"
+  },
+  {
+   "kind": "dependency",
+   "label": "chownr",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/chownr"
+  },
+  {
+   "kind": "dependency",
+   "label": "color",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/color"
+  },
+  {
+   "kind": "dependency",
+   "label": "color-convert",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/color-convert"
+  },
+  {
+   "kind": "dependency",
+   "label": "color-name",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/color-name"
+  },
+  {
+   "kind": "dependency",
+   "label": "color-string",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/color-string"
+  },
+  {
+   "kind": "dependency",
+   "label": "compressible",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/compressible"
+  },
+  {
+   "kind": "dependency",
+   "label": "compression",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/compression"
+  },
+  {
+   "kind": "dependency",
+   "label": "content-disposition",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/content-disposition"
+  },
+  {
+   "kind": "dependency",
+   "label": "content-type",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/content-type"
+  },
+  {
+   "kind": "dependency",
+   "label": "cookie",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/cookie"
+  },
+  {
+   "kind": "dependency",
+   "label": "cookie-signature",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/cookie-signature"
+  },
+  {
+   "kind": "dependency",
+   "label": "core-util-is",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/core-util-is"
+  },
+  {
+   "kind": "dependency",
+   "label": "cross-spawn",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/cross-spawn"
+  },
+  {
+   "kind": "dependency",
+   "label": "debug",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/debug"
+  },
+  {
+   "kind": "dependency",
+   "label": "depd",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/depd"
+  },
+  {
+   "kind": "dependency",
+   "label": "detect-libc",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/detect-libc"
+  },
+  {
+   "kind": "dependency",
+   "label": "docker/setup-qemu-action",
+   "ecosystem": "github",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "ehrbase",
+    "openemr"
+   ],
+   "id": "dep:pkg:github/docker/setup-qemu-action"
+  },
+  {
+   "kind": "dependency",
+   "label": "dunder-proto",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/dunder-proto"
+  },
+  {
+   "kind": "dependency",
+   "label": "eastasianwidth",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/eastasianwidth"
+  },
+  {
+   "kind": "dependency",
+   "label": "ee-first",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/ee-first"
+  },
+  {
+   "kind": "dependency",
+   "label": "emoji-regex",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/emoji-regex"
+  },
+  {
+   "kind": "dependency",
+   "label": "enabled",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/enabled"
+  },
+  {
+   "kind": "dependency",
+   "label": "encodeurl",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/encodeurl"
+  },
+  {
+   "kind": "dependency",
+   "label": "end-of-stream",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/end-of-stream"
+  },
+  {
+   "kind": "dependency",
+   "label": "es-define-property",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/es-define-property"
+  },
+  {
+   "kind": "dependency",
+   "label": "es-errors",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/es-errors"
+  },
+  {
+   "kind": "dependency",
+   "label": "es-object-atoms",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/es-object-atoms"
+  },
+  {
+   "kind": "dependency",
+   "label": "escape-html",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/escape-html"
+  },
+  {
+   "kind": "dependency",
+   "label": "etag",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/etag"
+  },
+  {
+   "kind": "dependency",
+   "label": "express",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/express"
+  },
+  {
+   "kind": "dependency",
+   "label": "extend",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/extend"
+  },
+  {
+   "kind": "dependency",
+   "label": "fecha",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/fecha"
+  },
+  {
+   "kind": "dependency",
+   "label": "finalhandler",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/finalhandler"
+  },
+  {
+   "kind": "dependency",
+   "label": "fn.name",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/fn.name"
+  },
+  {
+   "kind": "dependency",
+   "label": "foreground-child",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/foreground-child"
+  },
+  {
+   "kind": "dependency",
+   "label": "forwarded",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/forwarded"
+  },
+  {
+   "kind": "dependency",
+   "label": "fresh",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/fresh"
+  },
+  {
+   "kind": "dependency",
+   "label": "function-bind",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/function-bind"
+  },
+  {
+   "kind": "dependency",
+   "label": "get-intrinsic",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/get-intrinsic"
+  },
+  {
+   "kind": "dependency",
+   "label": "get-proto",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/get-proto"
+  },
+  {
+   "kind": "dependency",
+   "label": "glob",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/glob"
+  },
+  {
+   "kind": "dependency",
+   "label": "gopd",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/gopd"
+  },
+  {
+   "kind": "dependency",
+   "label": "graceful-fs",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/graceful-fs"
+  },
+  {
+   "kind": "dependency",
+   "label": "has-symbols",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/has-symbols"
+  },
+  {
+   "kind": "dependency",
+   "label": "hasown",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/hasown"
+  },
+  {
+   "kind": "dependency",
+   "label": "http-errors",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/http-errors"
+  },
+  {
+   "kind": "dependency",
+   "label": "http-proxy-agent",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/http-proxy-agent"
+  },
+  {
+   "kind": "dependency",
+   "label": "https-proxy-agent",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/https-proxy-agent"
+  },
+  {
+   "kind": "dependency",
+   "label": "iconv-lite",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/iconv-lite"
+  },
+  {
+   "kind": "dependency",
+   "label": "ieee754",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/ieee754"
+  },
+  {
+   "kind": "dependency",
+   "label": "immediate",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/immediate"
+  },
+  {
+   "kind": "dependency",
+   "label": "inherits",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/inherits"
+  },
+  {
+   "kind": "dependency",
+   "label": "ip-address",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [],
+   "id": "dep:pkg:npm/ip-address"
+  },
+  {
+   "kind": "dependency",
+   "label": "ipaddr.js",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/ipaddr.js"
+  },
+  {
+   "kind": "dependency",
+   "label": "is-fullwidth-code-point",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/is-fullwidth-code-point"
+  },
+  {
+   "kind": "dependency",
+   "label": "is-stream",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/is-stream"
+  },
+  {
+   "kind": "dependency",
+   "label": "isarray",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/isarray"
+  },
+  {
+   "kind": "dependency",
+   "label": "isexe",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/isexe"
+  },
+  {
+   "kind": "dependency",
+   "label": "jackspeak",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/jackspeak"
+  },
+  {
+   "kind": "dependency",
+   "label": "jsonfile",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/jsonfile"
+  },
+  {
+   "kind": "dependency",
+   "label": "jszip",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum"
+   ],
+   "id": "dep:pkg:npm/jszip"
+  },
+  {
+   "kind": "dependency",
+   "label": "kuler",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/kuler"
+  },
+  {
+   "kind": "dependency",
+   "label": "lie",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/lie"
+  },
+  {
+   "kind": "dependency",
+   "label": "lodash",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/lodash"
+  },
+  {
+   "kind": "dependency",
+   "label": "logform",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/logform"
+  },
+  {
+   "kind": "dependency",
+   "label": "lru-cache",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/lru-cache"
+  },
+  {
+   "kind": "dependency",
+   "label": "luxon",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/luxon"
+  },
+  {
+   "kind": "dependency",
+   "label": "math-intrinsics",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/math-intrinsics"
+  },
+  {
+   "kind": "dependency",
+   "label": "media-typer",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/media-typer"
+  },
+  {
+   "kind": "dependency",
+   "label": "merge-descriptors",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/merge-descriptors"
+  },
+  {
+   "kind": "dependency",
+   "label": "mime",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/mime"
+  },
+  {
+   "kind": "dependency",
+   "label": "mime-db",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/mime-db"
+  },
+  {
+   "kind": "dependency",
+   "label": "mime-types",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/mime-types"
+  },
+  {
+   "kind": "dependency",
+   "label": "minimatch",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/minimatch"
+  },
+  {
+   "kind": "dependency",
+   "label": "minipass",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/minipass"
+  },
+  {
+   "kind": "dependency",
+   "label": "minizlib",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/minizlib"
+  },
+  {
+   "kind": "dependency",
+   "label": "moment",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/moment"
+  },
+  {
+   "kind": "dependency",
+   "label": "ms",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/ms"
+  },
+  {
+   "kind": "dependency",
+   "label": "nan",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/nan"
+  },
+  {
+   "kind": "dependency",
+   "label": "negotiator",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/negotiator"
+  },
+  {
+   "kind": "dependency",
+   "label": "object-inspect",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/object-inspect"
+  },
+  {
+   "kind": "dependency",
+   "label": "on-finished",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/on-finished"
+  },
+  {
+   "kind": "dependency",
+   "label": "on-headers",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/on-headers"
+  },
+  {
+   "kind": "dependency",
+   "label": "once",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/once"
+  },
+  {
+   "kind": "dependency",
+   "label": "one-time",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/one-time"
+  },
+  {
+   "kind": "dependency",
+   "label": "pako",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/pako"
+  },
+  {
+   "kind": "dependency",
+   "label": "parseurl",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/parseurl"
+  },
+  {
+   "kind": "dependency",
+   "label": "path-key",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/path-key"
+  },
+  {
+   "kind": "dependency",
+   "label": "path-to-regexp",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/path-to-regexp"
+  },
+  {
+   "kind": "dependency",
+   "label": "picomatch",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/picomatch"
+  },
+  {
+   "kind": "dependency",
+   "label": "process-nextick-args",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/process-nextick-args"
+  },
+  {
+   "kind": "dependency",
+   "label": "proxy-addr",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/proxy-addr"
+  },
+  {
+   "kind": "dependency",
+   "label": "pump",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/pump"
+  },
+  {
+   "kind": "dependency",
+   "label": "punycode",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/punycode"
+  },
+  {
+   "kind": "dependency",
+   "label": "qs",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "medium",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum"
+   ],
+   "id": "dep:pkg:npm/qs"
+  },
+  {
+   "kind": "dependency",
+   "label": "range-parser",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/range-parser"
+  },
+  {
+   "kind": "dependency",
+   "label": "raw-body",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/raw-body"
+  },
+  {
+   "kind": "dependency",
+   "label": "readable-stream",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/readable-stream"
+  },
+  {
+   "kind": "dependency",
+   "label": "remark-gfm",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/remark-gfm"
+  },
+  {
+   "kind": "dependency",
+   "label": "retry",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/retry"
+  },
+  {
+   "kind": "dependency",
+   "label": "safe-buffer",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/safe-buffer"
+  },
+  {
+   "kind": "dependency",
+   "label": "safe-stable-stringify",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/safe-stable-stringify"
+  },
+  {
+   "kind": "dependency",
+   "label": "safer-buffer",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/safer-buffer"
+  },
+  {
+   "kind": "dependency",
+   "label": "sax",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/sax"
+  },
+  {
+   "kind": "dependency",
+   "label": "semver",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/semver"
+  },
+  {
+   "kind": "dependency",
+   "label": "send",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/send"
+  },
+  {
+   "kind": "dependency",
+   "label": "serve-static",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/serve-static"
+  },
+  {
+   "kind": "dependency",
+   "label": "setimmediate",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/setimmediate"
+  },
+  {
+   "kind": "dependency",
+   "label": "setprototypeof",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/setprototypeof"
+  },
+  {
+   "kind": "dependency",
+   "label": "shebang-command",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/shebang-command"
+  },
+  {
+   "kind": "dependency",
+   "label": "shebang-regex",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/shebang-regex"
+  },
+  {
+   "kind": "dependency",
+   "label": "side-channel",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/side-channel"
+  },
+  {
+   "kind": "dependency",
+   "label": "side-channel-list",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/side-channel-list"
+  },
+  {
+   "kind": "dependency",
+   "label": "side-channel-map",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/side-channel-map"
+  },
+  {
+   "kind": "dependency",
+   "label": "side-channel-weakmap",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/side-channel-weakmap"
+  },
+  {
+   "kind": "dependency",
+   "label": "signal-exit",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/signal-exit"
+  },
+  {
+   "kind": "dependency",
+   "label": "smart-buffer",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/smart-buffer"
+  },
+  {
+   "kind": "dependency",
+   "label": "socks",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/socks"
+  },
+  {
+   "kind": "dependency",
+   "label": "socks-proxy-agent",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/socks-proxy-agent"
+  },
+  {
+   "kind": "dependency",
+   "label": "stack-trace",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/stack-trace"
+  },
+  {
+   "kind": "dependency",
+   "label": "statuses",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/statuses"
+  },
+  {
+   "kind": "dependency",
+   "label": "string-width",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/string-width"
+  },
+  {
+   "kind": "dependency",
+   "label": "string_decoder",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/string_decoder"
+  },
+  {
+   "kind": "dependency",
+   "label": "strip-ansi",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/strip-ansi"
+  },
+  {
+   "kind": "dependency",
+   "label": "tar",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum"
+   ],
+   "id": "dep:pkg:npm/tar"
+  },
+  {
+   "kind": "dependency",
+   "label": "tar-fs",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/tar-fs"
+  },
+  {
+   "kind": "dependency",
+   "label": "tar-stream",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/tar-stream"
+  },
+  {
+   "kind": "dependency",
+   "label": "text-hex",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/text-hex"
+  },
+  {
+   "kind": "dependency",
+   "label": "tr46",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/tr46"
+  },
+  {
+   "kind": "dependency",
+   "label": "triple-beam",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/triple-beam"
+  },
+  {
+   "kind": "dependency",
+   "label": "type-is",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/type-is"
+  },
+  {
+   "kind": "dependency",
+   "label": "unpipe",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/unpipe"
+  },
+  {
+   "kind": "dependency",
+   "label": "util-deprecate",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/util-deprecate"
+  },
+  {
+   "kind": "dependency",
+   "label": "uuid",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/uuid"
+  },
+  {
+   "kind": "dependency",
+   "label": "vary",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/vary"
+  },
+  {
+   "kind": "dependency",
+   "label": "webidl-conversions",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/webidl-conversions"
+  },
+  {
+   "kind": "dependency",
+   "label": "whatwg-url",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/whatwg-url"
+  },
+  {
+   "kind": "dependency",
+   "label": "which",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/which"
+  },
+  {
+   "kind": "dependency",
+   "label": "winston",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/winston"
+  },
+  {
+   "kind": "dependency",
+   "label": "winston-transport",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/winston-transport"
+  },
+  {
+   "kind": "dependency",
+   "label": "wrap-ansi",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/wrap-ansi"
+  },
+  {
+   "kind": "dependency",
+   "label": "wrappy",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/wrappy"
+  },
+  {
+   "kind": "dependency",
+   "label": "xmlbuilder",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/xmlbuilder"
+  },
+  {
+   "kind": "dependency",
+   "label": "xmldoc",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/xmldoc"
+  },
+  {
+   "kind": "dependency",
+   "label": "yallist",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/yallist"
+  },
+  {
+   "kind": "dependency",
+   "label": "jest",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/jest"
+  },
+  {
+   "kind": "dependency",
+   "label": "jest-environment-jsdom",
+   "ecosystem": "npm",
+   "vulnerable": false,
+   "max_severity": "none",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/jest-environment-jsdom"
+  },
+  {
+   "kind": "dependency",
+   "label": "postcss",
+   "ecosystem": "npm",
+   "vulnerable": true,
+   "max_severity": "high",
+   "n_systems": 2,
+   "reachable_systems": [
+    "medplum",
+    "openemr"
+   ],
+   "id": "dep:pkg:npm/postcss"
+  }
+ ],
+ "links": [
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/actions/cache"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/actions/checkout"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/actions/setup-java"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/actions/upload-artifact"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.aspectj/aspectjweaver"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/codecov/codecov-action"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/commons-io/commons-io"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.apache.commons/commons-lang3"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/github/codeql-action"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/com.fasterxml.jackson.core/jackson-annotations"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.mockito/mockito-core"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/ossf/scorecard-action"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/peter-evans/create-pull-request"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.postgresql/postgresql"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-beans"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-context"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-context-support"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-core"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-jdbc"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-test"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-tx"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-web"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/org.springframework/spring-webmvc"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/actions/download-artifact"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/docker/build-push-action"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/docker/login-action"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/docker/setup-buildx-action"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/%40tootallnate/once"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/abort-controller"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/actions/create-github-app-token"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:github/actions/setup-node"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/cjs-module-lexer"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/core-js"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/encoding"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/err-code"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/event-target-shim"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/fast-uri"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/is-arguments"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/lodash.get"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/node-abort-controller"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/p-try"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/package-json-from-dist"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/path-scurry"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/promise-retry"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/set-blocking"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/toidentifier"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/undici-types"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/zod"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/cross-env"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/dotenv"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/eslint"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/eslint-plugin-import"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/identity-obj-proxy"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/prettier"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/turbo"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/typescript"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/react"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/react-dom"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:npm/vitest"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/com.github.ben-manes.caffeine/caffeine"
+  },
+  {
+   "source": "sys:openmrs",
+   "target": "dep:pkg:maven/ca.uhn.hapi.fhir/hapi-fhir-structures-r4"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/actions/cache"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/actions/checkout"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/actions/upload-artifact"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/codecov/codecov-action"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/github/codeql-action"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/peter-evans/create-pull-request"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/actions/download-artifact"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/docker/build-push-action"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/docker/login-action"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/docker/setup-buildx-action"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/actions/create-github-app-token"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/actions/setup-node"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/core-js"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/encoding"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/err-code"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/lodash.get"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/package-json-from-dist"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/path-scurry"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/promise-retry"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/toidentifier"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/undici-types"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/eslint"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/eslint-plugin-import"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/typescript"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40colors/colors"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40dabh/diagnostics"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40isaacs/cliui"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40isaacs/fs-minipass"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40pkgjs/parseargs"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40so-ric/colorspace"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40types/node"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/%40types/triple-beam"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/accepts"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/agent-base"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/ansi-regex"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/ansi-styles"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/async"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/balanced-match"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/base64-js"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/body-parser"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/brace-expansion"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/buffer"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/bytes"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/call-bind-apply-helpers"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/call-bound"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/chart.js"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/chownr"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/color"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/color-convert"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/color-name"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/color-string"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/compressible"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/compression"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/content-disposition"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/content-type"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/cookie"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/cookie-signature"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/core-util-is"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/cross-spawn"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/debug"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/depd"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/detect-libc"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:github/docker/setup-qemu-action"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/dunder-proto"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/eastasianwidth"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/ee-first"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/emoji-regex"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/enabled"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/encodeurl"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/end-of-stream"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/es-define-property"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/es-errors"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/es-object-atoms"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/escape-html"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/etag"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/express"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/extend"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/fecha"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/finalhandler"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/fn.name"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/foreground-child"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/forwarded"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/fresh"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/function-bind"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/get-intrinsic"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/get-proto"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/glob"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/gopd"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/graceful-fs"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/has-symbols"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/hasown"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/http-errors"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/http-proxy-agent"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/https-proxy-agent"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/iconv-lite"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/ieee754"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/immediate"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/inherits"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/ip-address"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/ipaddr.js"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/is-fullwidth-code-point"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/is-stream"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/isarray"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/isexe"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/jackspeak"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/jsonfile"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/jszip"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/kuler"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/lie"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/lodash"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/logform"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/lru-cache"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/luxon"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/math-intrinsics"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/media-typer"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/merge-descriptors"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/mime"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/mime-db"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/mime-types"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/minimatch"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/minipass"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/minizlib"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/moment"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/ms"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/nan"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/negotiator"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/object-inspect"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/on-finished"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/on-headers"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/once"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/one-time"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/pako"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/parseurl"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/path-key"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/path-to-regexp"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/picomatch"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/process-nextick-args"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/proxy-addr"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/pump"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/punycode"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/qs"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/range-parser"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/raw-body"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/readable-stream"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/remark-gfm"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/retry"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/safe-buffer"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/safe-stable-stringify"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/safer-buffer"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/sax"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/semver"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/send"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/serve-static"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/setimmediate"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/setprototypeof"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/shebang-command"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/shebang-regex"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/side-channel"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/side-channel-list"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/side-channel-map"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/side-channel-weakmap"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/signal-exit"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/smart-buffer"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/socks"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/socks-proxy-agent"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/stack-trace"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/statuses"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/string-width"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/string_decoder"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/strip-ansi"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/tar"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/tar-fs"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/tar-stream"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/text-hex"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/tr46"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/triple-beam"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/type-is"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/unpipe"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/util-deprecate"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/uuid"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/vary"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/webidl-conversions"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/whatwg-url"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/which"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/winston"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/winston-transport"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/wrap-ansi"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/wrappy"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/xmlbuilder"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/xmldoc"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/yallist"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/jest"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/jest-environment-jsdom"
+  },
+  {
+   "source": "sys:openemr",
+   "target": "dep:pkg:npm/postcss"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/actions/cache"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/actions/checkout"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/actions/setup-java"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/actions/upload-artifact"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.aspectj/aspectjweaver"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/commons-io/commons-io"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.apache.commons/commons-lang3"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/github/codeql-action"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/com.fasterxml.jackson.core/jackson-annotations"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/com.fasterxml.jackson.core/jackson-databind"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.mockito/mockito-core"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.postgresql/postgresql"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-beans"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-context"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-context-support"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-core"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-jdbc"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-test"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-tx"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-web"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/org.springframework/spring-webmvc"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/actions/download-artifact"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/docker/build-push-action"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/docker/login-action"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/docker/setup-buildx-action"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/com.github.ben-manes.caffeine/caffeine"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:maven/ca.uhn.hapi.fhir/hapi-fhir-structures-r4"
+  },
+  {
+   "source": "sys:ehrbase",
+   "target": "dep:pkg:github/docker/setup-qemu-action"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/actions/cache"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/actions/checkout"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/actions/upload-artifact"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/github/codeql-action"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/ossf/scorecard-action"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/docker/login-action"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/docker/setup-buildx-action"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40tootallnate/once"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/abort-controller"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:github/actions/setup-node"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/cjs-module-lexer"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/event-target-shim"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/fast-uri"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/is-arguments"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/node-abort-controller"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/p-try"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/package-json-from-dist"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/path-scurry"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/set-blocking"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/toidentifier"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/undici-types"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/zod"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/cross-env"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/dotenv"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/identity-obj-proxy"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/prettier"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/turbo"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/typescript"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/react"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/react-dom"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/vitest"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40colors/colors"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40dabh/diagnostics"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40isaacs/cliui"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40isaacs/fs-minipass"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40pkgjs/parseargs"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40so-ric/colorspace"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40types/node"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/%40types/triple-beam"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/accepts"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/agent-base"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/ansi-regex"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/ansi-styles"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/async"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/balanced-match"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/base64-js"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/body-parser"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/brace-expansion"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/buffer"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/bytes"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/call-bind-apply-helpers"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/call-bound"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/chart.js"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/chownr"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/color"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/color-convert"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/color-name"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/color-string"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/compressible"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/compression"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/content-disposition"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/content-type"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/cookie"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/cookie-signature"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/core-util-is"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/cross-spawn"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/debug"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/depd"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/detect-libc"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/dunder-proto"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/eastasianwidth"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/ee-first"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/emoji-regex"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/enabled"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/encodeurl"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/end-of-stream"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/es-define-property"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/es-errors"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/es-object-atoms"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/escape-html"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/etag"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/express"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/extend"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/fecha"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/finalhandler"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/fn.name"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/foreground-child"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/forwarded"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/fresh"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/function-bind"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/get-intrinsic"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/get-proto"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/glob"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/gopd"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/graceful-fs"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/has-symbols"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/hasown"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/http-errors"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/http-proxy-agent"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/https-proxy-agent"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/iconv-lite"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/ieee754"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/immediate"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/inherits"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/ip-address"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/ipaddr.js"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/is-fullwidth-code-point"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/is-stream"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/isarray"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/isexe"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/jackspeak"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/jsonfile"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/jszip"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/kuler"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/lie"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/lodash"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/logform"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/lru-cache"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/luxon"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/math-intrinsics"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/media-typer"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/merge-descriptors"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/mime"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/mime-db"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/mime-types"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/minimatch"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/minipass"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/minizlib"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/moment"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/ms"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/nan"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/negotiator"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/object-inspect"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/on-finished"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/on-headers"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/once"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/one-time"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/pako"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/parseurl"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/path-key"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/path-to-regexp"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/picomatch"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/process-nextick-args"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/proxy-addr"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/pump"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/punycode"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/qs"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/range-parser"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/raw-body"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/readable-stream"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/remark-gfm"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/retry"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/safe-buffer"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/safe-stable-stringify"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/safer-buffer"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/sax"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/semver"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/send"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/serve-static"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/setimmediate"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/setprototypeof"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/shebang-command"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/shebang-regex"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/side-channel"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/side-channel-list"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/side-channel-map"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/side-channel-weakmap"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/signal-exit"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/smart-buffer"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/socks"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/socks-proxy-agent"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/stack-trace"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/statuses"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/string-width"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/string_decoder"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/strip-ansi"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/tar"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/tar-fs"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/tar-stream"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/text-hex"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/tr46"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/triple-beam"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/type-is"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/unpipe"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/util-deprecate"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/uuid"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/vary"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/webidl-conversions"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/whatwg-url"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/which"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/winston"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/winston-transport"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/wrap-ansi"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/wrappy"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/xmlbuilder"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/xmldoc"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/yallist"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/jest"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/jest-environment-jsdom"
+  },
+  {
+   "source": "sys:medplum",
+   "target": "dep:pkg:npm/postcss"
+  }
+ ]
+}

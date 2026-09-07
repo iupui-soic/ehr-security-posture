@@ -1,0 +1,35 @@
+{
+ "system_id": "gnuhealth",
+ "cpe_hints": [
+  "cpe:2.3:a:gnu:health",
+  "cpe:2.3:a:gnusolidario:gnu_health"
+ ],
+ "queries": [
+  {
+   "method": "cpe",
+   "query": "cpe:2.3:a:gnu:health",
+   "count": 0
+  },
+  {
+   "method": "cpe",
+   "query": "cpe:2.3:a:gnusolidario:gnu_health",
+   "count": 0
+  },
+  {
+   "method": "keyword",
+   "query": "gnu health",
+   "count": 0
+  },
+  {
+   "method": "keyword",
+   "query": "gnuhealth",
+   "count": 0
+  }
+ ],
+ "vulnerabilities": [],
+ "match_meta": {},
+ "n_total": 0,
+ "n_high": 0,
+ "n_low": 0,
+ "snapshot_date": "2026-06-09"
+}
